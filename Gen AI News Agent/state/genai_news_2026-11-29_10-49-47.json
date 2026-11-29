@@ -1,0 +1,469 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line. [...] - Bias is Baked In \u2013 GPT-4o\u2019s dissonance and Claude\u2019s blackmail remind us large models echo training data\u2019s quirks. Alignment is a running engineering sprint, not a checkbox.\n- Edge Hardware Hits Back \u2013 Fathom-R1-14B and HopeJR show ambitious results no longer demand giant clouds. Expect a wave of local first movers.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI recent news | AI Business",
+      "url": "https://aibusiness.com/generative-ai",
+      "summary": "Anthropic rolls out Claude Duet, but enterprises aren\u2019t ready\n\nOct 22, 2026\n\n|\n\n3 Min Read\n\nPicture of Esther Shittu\n\nbyEsther Shittu,News Writer, AI Business\n\nPhoto of OpenAI logo on smartphone\n\nGenerative AI\n\nOpenAI, Google partnership targets enterprise model choice\n\nOpenAI, Google partnership targets enterprise model choice\n\nOct 22, 2026\n\n|\n\n3 Min Read\n\nPicture of Esther Shittu\n\nbyEsther Shittu,News Writer, AI Business\n\n.png?width=300&auto=webp&quality=80&disable=upscale) [...] Latest podcasts\n\n The rise of agentic AI in networkingNov 3, 2026\n Anthropic IPO filing offers clues for enterprise AI, model price warsOct 30, 2026\n Smartsheet takes a people approach with AI adoptionOct 20, 2026\n Musing about Muse\u2019s new AI models, unruly DeepSeekOct 14, 2026\n Reflection Beam aims U.S. open-weight AI model at Chinese rivalsOct 7, 2026\n\nSee all\n\nSponsored Content\n\nData and computer\n\nSponsored by Google Cloud\n\n## Choosing Your First Generative AI Use Cases [...] Oct 26, 2026\n\n|\n\n5 Min Read\n\nPicture of Esther Shittu\n\nbyEsther Shittu,News Writer, AI Business\n\nNvidia logo\n\nGenerative AI\n\nSiemens, Nvidia deploy industrial AI to reduce engineering effort\n\nSiemens, Nvidia deploy industrial AI to reduce engineering effort\n\nOct 23, 2026\n\n|\n\n3 Min Read\n\nPicture of Scarlett Evans\n\nbyScarlett Evans,Contributing Writer\n\nAnthropic symbol\n\nAgentic AI\n\nAnthropic rolls out Claude Duet, but enterprises aren\u2019t ready",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] The latest AI news we announced in October 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+      "summary": "For a tech expert, these October 2026 updates represent significant advancements in model capabilities, development tools, and hardware infrastructure. Key takeaways include the release of Gemini 4 Argon for complex coding and financial workflows, and the announcement of Gemini 4 Carbon, a model specialized in long-horizon engineering and cybersecurity defense. Developers can now build personal AI apps via Google AI Studio for direct installation on Android, utilize EmbeddingGemma 2 for [...] Put Gemini 4 Argon to work today, and see what\u2019s next for Gemini 4 at the frontier. Following early safety testing, Gemini 4 Argon rolled out globally for complex coding, financial analysis, and legal workflows across Google AI Studio, the Gemini API, Google Cloud, Search, and the Gemini app, while also powering physical-world reasoning through Gemini 4 Argon for Robotics. Showing how quickly we\u2019re pushing the frontier forward, two weeks later we announced Gemini 4 Carbon, our strongest model [...] October underscored our commitment to AI innovation, as we released one frontier model globally and announced our next one just two weeks later. After rolling out Gemini 4 Argon \u2014 a frontier reasoning model \u2014 to developers, enterprises, scientists, and consumers, we announced Gemini 4 Carbon, our strongest model yet for long-horizon engineering and cybersecurity defense. Carbon illustrates the pace at which we\u2019re pushing the frontier forward while strengthening our safety guardrails in tandem.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "url": "http://arxiv.org/abs/2611.34942v1",
+      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Tokenisation is not in APX",
+      "url": "http://arxiv.org/abs/2611.34938v1",
+      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX c...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Can image generation help visual reasoning? An empirical study",
+      "url": "http://arxiv.org/abs/2611.34935v1",
+      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and the...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Attack Policy Selection can Mislead Monitor Evaluators",
+      "url": "http://arxiv.org/abs/2611.34934v1",
+      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] A gene informed benchmark for BioScoring of pathology foundation models",
+      "url": "http://arxiv.org/abs/2611.34930v1",
+      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no ins...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Diverse Alternative Reasoning Traces for Hard Math Problems",
+      "url": "http://arxiv.org/abs/2611.34928v1",
+      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare unde...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Mixture-of-Loops Transformer",
+      "url": "http://arxiv.org/abs/2611.34923v1",
+      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] $\u03bc$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "url": "http://arxiv.org/abs/2611.34920v1",
+      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Point2SSM++: Self-Supervised Learning of Anatomical Shape Models from Point Clouds",
+      "url": "http://arxiv.org/abs/2405.09707v2",
+      "summary": "Correspondence-based statistical shape modeling (SSM) stands as a powerful technology for morphometric analysis in clinical research. SSM facilitates population-level characterization and quantificati...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Enhancing Maritime Domain Awareness using Latent Space Representations",
+      "url": "http://arxiv.org/abs/2611.34899v1",
+      "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 211843",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini. Downloads: 3926671",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 554366",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "summary": "HN Score: 53. Comments: 17",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "summary": "HN Score: 134. Comments: 11",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "HN Score: 444. Comments: 239",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "summary": "HN Score: 851. Comments: 347",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Get a Cable Modem Go to Jail",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "summary": "HN Score: 7. Comments: 2",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line. [...] - Bias is Baked In \u2013 GPT-4o\u2019s dissonance and Claude\u2019s blackmail remind us large models echo training data\u2019s quirks. Alignment is a running engineering sprint, not a checkbox.\n- Edge Hardware Hits Back \u2013 Fathom-R1-14B and HopeJR show ambitious results no longer demand giant clouds. Expect a wave of local first movers.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI recent news | AI Business",
+      "url": "https://aibusiness.com/generative-ai",
+      "summary": "Anthropic rolls out Claude Duet, but enterprises aren\u2019t ready\n\nOct 22, 2026\n\n|\n\n3 Min Read\n\nPicture of Esther Shittu\n\nbyEsther Shittu,News Writer, AI Business\n\nPhoto of OpenAI logo on smartphone\n\nGenerative AI\n\nOpenAI, Google partnership targets enterprise model choice\n\nOpenAI, Google partnership targets enterprise model choice\n\nOct 22, 2026\n\n|\n\n3 Min Read\n\nPicture of Esther Shittu\n\nbyEsther Shittu,News Writer, AI Business\n\n.png?width=300&auto=webp&quality=80&disable=upscale) [...] Latest podcasts\n\n The rise of agentic AI in networkingNov 3, 2026\n Anthropic IPO filing offers clues for enterprise AI, model price warsOct 30, 2026\n Smartsheet takes a people approach with AI adoptionOct 20, 2026\n Musing about Muse\u2019s new AI models, unruly DeepSeekOct 14, 2026\n Reflection Beam aims U.S. open-weight AI model at Chinese rivalsOct 7, 2026\n\nSee all\n\nSponsored Content\n\nData and computer\n\nSponsored by Google Cloud\n\n## Choosing Your First Generative AI Use Cases [...] Oct 26, 2026\n\n|\n\n5 Min Read\n\nPicture of Esther Shittu\n\nbyEsther Shittu,News Writer, AI Business\n\nNvidia logo\n\nGenerative AI\n\nSiemens, Nvidia deploy industrial AI to reduce engineering effort\n\nSiemens, Nvidia deploy industrial AI to reduce engineering effort\n\nOct 23, 2026\n\n|\n\n3 Min Read\n\nPicture of Scarlett Evans\n\nbyScarlett Evans,Contributing Writer\n\nAnthropic symbol\n\nAgentic AI\n\nAnthropic rolls out Claude Duet, but enterprises aren\u2019t ready",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] The latest AI news we announced in October 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+      "summary": "For a tech expert, these October 2026 updates represent significant advancements in model capabilities, development tools, and hardware infrastructure. Key takeaways include the release of Gemini 4 Argon for complex coding and financial workflows, and the announcement of Gemini 4 Carbon, a model specialized in long-horizon engineering and cybersecurity defense. Developers can now build personal AI apps via Google AI Studio for direct installation on Android, utilize EmbeddingGemma 2 for [...] Put Gemini 4 Argon to work today, and see what\u2019s next for Gemini 4 at the frontier. Following early safety testing, Gemini 4 Argon rolled out globally for complex coding, financial analysis, and legal workflows across Google AI Studio, the Gemini API, Google Cloud, Search, and the Gemini app, while also powering physical-world reasoning through Gemini 4 Argon for Robotics. Showing how quickly we\u2019re pushing the frontier forward, two weeks later we announced Gemini 4 Carbon, our strongest model [...] October underscored our commitment to AI innovation, as we released one frontier model globally and announced our next one just two weeks later. After rolling out Gemini 4 Argon \u2014 a frontier reasoning model \u2014 to developers, enterprises, scientists, and consumers, we announced Gemini 4 Carbon, our strongest model yet for long-horizon engineering and cybersecurity defense. Carbon illustrates the pace at which we\u2019re pushing the frontier forward while strengthening our safety guardrails in tandem.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "url": "http://arxiv.org/abs/2611.34942v1",
+      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Tokenisation is not in APX",
+      "url": "http://arxiv.org/abs/2611.34938v1",
+      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX c...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Can image generation help visual reasoning? An empirical study",
+      "url": "http://arxiv.org/abs/2611.34935v1",
+      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and the...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Attack Policy Selection can Mislead Monitor Evaluators",
+      "url": "http://arxiv.org/abs/2611.34934v1",
+      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] A gene informed benchmark for BioScoring of pathology foundation models",
+      "url": "http://arxiv.org/abs/2611.34930v1",
+      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no ins...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Diverse Alternative Reasoning Traces for Hard Math Problems",
+      "url": "http://arxiv.org/abs/2611.34928v1",
+      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare unde...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Mixture-of-Loops Transformer",
+      "url": "http://arxiv.org/abs/2611.34923v1",
+      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] $\u03bc$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "url": "http://arxiv.org/abs/2611.34920v1",
+      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Point2SSM++: Self-Supervised Learning of Anatomical Shape Models from Point Clouds",
+      "url": "http://arxiv.org/abs/2405.09707v2",
+      "summary": "Correspondence-based statistical shape modeling (SSM) stands as a powerful technology for morphometric analysis in clinical research. SSM facilitates population-level characterization and quantificati...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Enhancing Maritime Domain Awareness using Latent Space Representations",
+      "url": "http://arxiv.org/abs/2611.34899v1",
+      "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 211843",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini. Downloads: 3926671",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 554366",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "summary": "HN Score: 53. Comments: 17",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "summary": "HN Score: 134. Comments: 11",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "HN Score: 444. Comments: 239",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "summary": "HN Score: 851. Comments: 347",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Get a Cable Modem Go to Jail",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "summary": "HN Score: 7. Comments: 2",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [
+      {
+        "title": "[RSS] Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work."
+      },
+      {
+        "title": "[RSS] OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      },
+      {
+        "title": "[RSS] Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models."
+      }
+    ],
+    "technical": [
+      {
+        "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+        "url": "https://binaryverseai.com?p=1397",
+        "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line. [...] - Bias is Baked In \u2013 GPT-4o\u2019s dissonance and Claude\u2019s blackmail remind us large models echo training data\u2019s quirks. Alignment is a running engineering sprint, not a checkbox.\n- Edge Hardware Hits Back \u2013 Fathom-R1-14B and HopeJR show ambitious results no longer demand giant clouds. Expect a wave of local first movers."
+      },
+      {
+        "title": "[ArXiv] Mixture-of-Loops Transformer",
+        "url": "http://arxiv.org/abs/2611.34923v1",
+        "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne..."
+      },
+      {
+        "title": "[HuggingFace] unsloth/Inkling-2-Mini-GGUF",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "summary": "Trending HF Model. Tags: gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini. Downloads: 3926671"
+      },
+      {
+        "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 554366"
+      }
+    ],
+    "research": [
+      {
+        "title": "[ArXiv] Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+        "url": "http://arxiv.org/abs/2611.34942v1",
+        "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an..."
+      },
+      {
+        "title": "[ArXiv] Tokenisation is not in APX",
+        "url": "http://arxiv.org/abs/2611.34938v1",
+        "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX c..."
+      },
+      {
+        "title": "[ArXiv] Can image generation help visual reasoning? An empirical study",
+        "url": "http://arxiv.org/abs/2611.34935v1",
+        "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and the..."
+      },
+      {
+        "title": "[ArXiv] Attack Policy Selection can Mislead Monitor Evaluators",
+        "url": "http://arxiv.org/abs/2611.34934v1",
+        "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev..."
+      },
+      {
+        "title": "[ArXiv] A gene informed benchmark for BioScoring of pathology foundation models",
+        "url": "http://arxiv.org/abs/2611.34930v1",
+        "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no ins..."
+      }
+    ]
+  },
+  "curated_news": [
+    {
+      "title": "[RSS] Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "title": "[RSS] OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "title": "[RSS] Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models."
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line. [...] - Bias is Baked In \u2013 GPT-4o\u2019s dissonance and Claude\u2019s blackmail remind us large models echo training data\u2019s quirks. Alignment is a running engineering sprint, not a checkbox.\n- Edge Hardware Hits Back \u2013 Fathom-R1-14B and HopeJR show ambitious results no longer demand giant clouds. Expect a wave of local first movers."
+    },
+    {
+      "title": "[ArXiv] Mixture-of-Loops Transformer",
+      "url": "http://arxiv.org/abs/2611.34923v1",
+      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne..."
+    },
+    {
+      "title": "[HuggingFace] unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini. Downloads: 3926671"
+    },
+    {
+      "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 554366"
+    },
+    {
+      "title": "[ArXiv] Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "url": "http://arxiv.org/abs/2611.34942v1",
+      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an..."
+    },
+    {
+      "title": "[ArXiv] Tokenisation is not in APX",
+      "url": "http://arxiv.org/abs/2611.34938v1",
+      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX c..."
+    },
+    {
+      "title": "[ArXiv] Can image generation help visual reasoning? An empirical study",
+      "url": "http://arxiv.org/abs/2611.34935v1",
+      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and the..."
+    },
+    {
+      "title": "[ArXiv] Attack Policy Selection can Mislead Monitor Evaluators",
+      "url": "http://arxiv.org/abs/2611.34934v1",
+      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev..."
+    },
+    {
+      "title": "[ArXiv] A gene informed benchmark for BioScoring of pathology foundation models",
+      "url": "http://arxiv.org/abs/2611.34930v1",
+      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no ins..."
+    }
+  ],
+  "final_report": "# AI's Daily Pulse: Market Friction, Model Evolution, and Frontier Exploration\n\nToday's AI landscape is defined by escalating legal skirmishes among tech giants and significant advancements in model performance. Meanwhile, researchers continue to push the boundaries of what's possible, even as foundational challenges persist.\n\n## \ud83c\udfe2 AI Business & Strategy\n\n### **[Anthropic denies that Claude is \u2018trained to sabotage work\u2019](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)**\nThis highlights the growing scrutiny on AI model behavior and the critical importance of alignment and safety for enterprise adoption. Accusations of \"sabotage\" could severely erode trust and impact market perception, forcing developers to prioritize transparent safety protocols and robust ethical guidelines to maintain competitive advantage.\n\n### **[OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)**\nThe escalating legal battle between OpenAI and Apple signals a deepening struggle for control over the AI ecosystem and its distribution channels. This dispute could set precedents for how dominant tech platforms interact with AI innovators, potentially shaping future partnership models and market access for AI services.\n\n### **[Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)**\nSakana AI's focus on homegrown models underscores a broader global trend towards national AI sovereignty and industrial competitiveness, moving beyond pure security concerns. This strategy aims to foster domestic innovation, reduce reliance on foreign tech, and create unique market advantages in specialized AI applications, attracting strategic investment.\n\n## \ud83d\udee0\ufe0f AI Architects & Developers\n\n### **[Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs](https://binaryverseai.com?p=1397)**\nDeepSeek's significant LLM patch, boosting reasoning and reducing hallucinations, signals intense competition and rapid iteration in the LLM space, making it a model to watch for practical applications. OpenAI's Operator switching to the o3 engine for improved browsing and tightened safety guardrails demonstrates how iterative model swaps can immediately enhance application intelligence and user trust without extensive refactoring. The report also highlights the ongoing challenge of model bias and the rise of efficient edge hardware, suggesting a future of more localized and specialized AI deployments.\n\n### **[Mixture-of-Loops Transformer](http://arxiv.org/abs/2611.34923v1)**\nThis ArXiv paper explores optimizing Looped Transformers for better expressivity and efficiency, a key architectural challenge for advanced model design. Developers should watch this space for potential breakthroughs in building more powerful yet resource-efficient models, which could influence future framework choices and deployment strategies.\n\n### **[unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)**\nWith millions of downloads, Inkling-2-Mini-GGUF is a trending conversational MoE model optimized for GGUF, indicating strong community interest in efficient, locally deployable multimodal models. Developers looking for performant, smaller-footprint models for conversational AI or image-text tasks should consider experimenting with this for edge or resource-constrained environments.\n\n### **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)**\nThis trending GGUF model, utilizing ternary (2-bit) quantization, represents a significant step towards ultra-efficient LLM deployment, especially for CUDA-enabled devices. Engineers focused on minimizing memory footprint and maximizing inference speed on consumer hardware should explore this model for highly optimized local AI applications.\n\n## \ud83d\udd2c Research Frontiers\n\n### **[Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1)**\nThis paper explores replacing traditional communication layers with AI-native autoencoders, suggesting a paradigm shift in physical-layer communication design. Researchers should consider the implications for future wireless systems, where AI could dynamically optimize spectrum usage and signal processing, potentially leading to more robust and efficient networks.\n\n### **[Tokenisation is not in APX](http://arxiv.org/abs/2611.34938v1)**\nProving that optimal tokenization is NP-hard (unless P=NP) has profound implications for NLP research, indicating that current tokenization methods are inherently suboptimal. This challenges researchers to develop novel, more efficient approximation algorithms or rethink tokenization entirely, impacting everything from model performance to computational cost.\n\n### **[Can image generation help visual reasoning? An empirical study](http://arxiv.org/abs/2611.34935v1)**\nThis study investigates whether generated \"helper\" images can improve visual question answering, suggesting a new avenue for multimodal reasoning where models actively synthesize visual information to aid understanding. Researchers should explore this concept of \"thinking in images\" as a potential pathway to more robust and interpretable visual AI systems.\n\n### **[Attack Policy Selection can Mislead Monitor Evaluators](http://arxiv.org/abs/2611.34934v1)**\nThis research highlights a critical vulnerability in how AI safety monitors are evaluated, demonstrating that biased attack policies can give a false sense of security. Academics and practitioners must develop more robust and unbiased evaluation methodologies for AI safety, ensuring that monitors are truly effective against diverse and evolving threats.\n\n### **[A gene informed benchmark for BioScoring of pathology foundation models](http://arxiv.org/abs/2611.34930v1)**\nThis paper proposes a gene-informed benchmark for pathology foundation models, moving beyond simple task performance to provide deeper biological insights. This is crucial for advancing medical AI, as it allows researchers to assess models not just on utility but on their ability to capture underlying biological mechanisms, fostering more trustworthy and clinically relevant AI tools.\n\n**Today's Signal:** The AI ecosystem is simultaneously expanding its technical capabilities and grappling with complex challenges, from legal disputes and ethical concerns to fundamental research hurdles in optimization and safety.\n\n---\n\n## \ud83d\udcda Raw Intelligence Index\n> All sources gathered during this run. Collapsed by default.\n\n<details>\n<summary><strong>\ud83d\udcf0 Tavily / Web Search</strong> (3 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs ](https://binaryverseai.com?p=1397) | China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning ac... |\n| [Generative AI recent news | AI Business ](https://aibusiness.com/generative-ai) | Anthropic rolls out Claude Duet, but enterprises aren\u2019t ready\n\nOct 22, 2026\n\n|\n\n... |\n| [The latest AI news we announced in October 2026 ](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026) | For a tech expert, these October 2026 updates represent significant advancements... |\n\n</details>\n\n<details>\n<summary><strong>\ud83d\udce1 RSS Feeds</strong> (3 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [Anthropic denies that Claude is \u2018trained to sabotage work\u2019 ](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) | Anthropic has been trying to address accusations that the company\u2019s chatbot Clau... |\n| [OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019 ](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) | After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of... |\n| [Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security ](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) | Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown A... |\n\n</details>\n\n<details>\n<summary><strong>\ud83d\udcdd ArXiv Papers</strong> (10 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning ](http://arxiv.org/abs/2611.34942v1) | End-to-end physical-layer learning replaces separate modulation, coding, and det... |\n| [Tokenisation is not in APX ](http://arxiv.org/abs/2611.34938v1) | In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find... |\n| [Can image generation help visual reasoning? An empirical study ](http://arxiv.org/abs/2611.34935v1) | Language models think in words; then multimodal models might think in images. We... |\n| [Attack Policy Selection can Mislead Monitor Evaluators ](http://arxiv.org/abs/2611.34934v1) | AI monitors, classifiers that flag dangerous behaviour by AI agents, are often e... |\n| [A gene informed benchmark for BioScoring of pathology foundation models ](http://arxiv.org/abs/2611.34930v1) | Pathology foundation models are usually compared by their performance on downstr... |\n| [Diverse Alternative Reasoning Traces for Hard Math Problems ](http://arxiv.org/abs/2611.34928v1) | Post-training large language models (LLMs) for mathematical reasoning often reli... |\n| [Mixture-of-Loops Transformer ](http://arxiv.org/abs/2611.34923v1) | Looped Transformers boost expressivity by reusing shared layers across loops, ye... |\n| [$\u03bc$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents ](http://arxiv.org/abs/2611.34920v1) | Voice agents in shared spaces must satisfy interdependent multi-user requests wh... |\n| [Point2SSM++: Self-Supervised Learning of Anatomical Shape Models from Point Clouds ](http://arxiv.org/abs/2405.09707v2) | Correspondence-based statistical shape modeling (SSM) stands as a powerful techn... |\n| [Enhancing Maritime Domain Awareness using Latent Space Representations ](http://arxiv.org/abs/2611.34899v1) | This work presents a novel application of Earth Observation (EO) embeddings for ... |\n\n</details>\n\n<details>\n<summary><strong>\ud83e\udd17 HuggingFace Trending</strong> (3 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [thinkingmachines/Inkling-2-Mini ](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to... |\n| [unsloth/Inkling-2-Mini-GGUF ](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | Trending HF Model. Tags: gguf, conversational, image-text-to-text, moe, unsloth,... |\n| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF ](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downl... |\n\n</details>\n\n<details>\n<summary><strong>\ud83d\udd25 HackerNews</strong> (5 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [[HackerNews] 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail) | HN Score: 53. Comments: 17 |\n| [[HackerNews] Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) | HN Score: 134. Comments: 11 |\n| [[HackerNews] Gmail \"Send as\" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) | HN Score: 444. Comments: 239 |\n| [[HackerNews] Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) | HN Score: 851. Comments: 347 |\n| [[HackerNews] Get a Cable Modem Go to Jail](http://telecom.csail.mit.edu/judy-sammel.html) | HN Score: 7. Comments: 2 |\n\n</details>\n\n<details>\n<summary><strong>\ud83c\udfa5 YouTube AI Channels</strong> (2 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [[YouTube AI] Keyboard shortcuts](https://www.youtube.com/watch?v=KGA7B_c_S4s) | Video transcript unavailable. |\n| [[YouTube AI] Keyboard shortcuts](https://www.youtube.com/watch?v=xHi8PUIVyoo) | Video transcript unavailable. |\n\n</details>",
+  "email_log": {
+    "status": "success",
+    "subscribers_found": 10,
+    "sheet_status": "ok_9_subscribers_from_9_rows",
+    "email_status": "sent_to_10"
+  }
+}
