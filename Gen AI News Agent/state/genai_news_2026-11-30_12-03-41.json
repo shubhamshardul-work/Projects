@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] QuData News | Updates on Generative AI | Latest Breakthroughs, Innovations & Trends",
+      "url": "https://qudata.com/en/news/tags/generative",
+      "summary": "China\u2019s Moonshot AI has launched Kimi K3, the world\u2019s largest open-weight AI model, featuring 2.8 trillion parameters and a 1 million-token context window. The release marks another major milestone in open AI, highlighting China\u2019s rapid progress in frontier AI development and intensifying global competition with leading U.S. AI companies. [...] Google has launched Gemini 3, its most advanced AI model yet, along with Antigravity, a new agent-first platform that lets AI autonomously plan and execute complex tasks. Together, they elevate learning, coding, and workflow automation with enhanced reasoning and multimodal capabilities. [...] MIT researchers have developed a new framework, simplifying image generation into a single step. The team enhanced existing models like Stable Diffusion, by demonstrating the new framework's ability to quickly create high-quality visual content.\n\nStability AI presented the latest advancement in image generative AI models \u2013 Stable Diffusion 3. Its expanded parameter range and diffusion transformer architecture ensure smooth generation of comple",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "An Arabic and English LLM was released in late August. The open-source model Jais was released in partnership between G42's Inception, Mohamed bin Zayed University of Artificial Intelligence, and Cerebras Systems. Jais is not the first open-source language model to emer",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] Qwen 2.5 Max by Alibaba: On January 29, 2025, Alibaba unveiled its latest artificial intelligence model, Qwen 2.5-Max, asserting that it surpasses leading AI models such as OpenAI\u2019s GPT-4o, DeepSeek-V3, and Meta\u2019s Llama-3.1-405B in various performance benchmarks. [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Whatever you do with AI, don\u2019t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "http://arxiv.org/abs/2611.37957v1",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "url": "http://arxiv.org/abs/2611.37955v1",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "url": "http://arxiv.org/abs/2611.37953v1",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Native Position Reindexing for Sparse Attention",
+      "url": "http://arxiv.org/abs/2611.37952v1",
+      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2611.37948v1",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Agnostic Online Learning with Reliable Abstention",
+      "url": "http://arxiv.org/abs/2611.37947v1",
+      "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversa...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "url": "http://arxiv.org/abs/2611.37942v1",
+      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "url": "http://arxiv.org/abs/2611.37941v1",
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangeme...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+      "url": "http://arxiv.org/abs/2611.37938v1",
+      "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time,...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "http://arxiv.org/abs/2611.37936v1",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 241735",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 659285",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini. Downloads: 4246128",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "HN Score: 402. Comments: 152",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "HN Score: 442. Comments: 118",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "summary": "HN Score: 485. Comments: 412",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "summary": "HN Score: 881. Comments: 405",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "summary": "HN Score: 111. Comments: 16",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] QuData News | Updates on Generative AI | Latest Breakthroughs, Innovations & Trends",
+      "url": "https://qudata.com/en/news/tags/generative",
+      "summary": "China\u2019s Moonshot AI has launched Kimi K3, the world\u2019s largest open-weight AI model, featuring 2.8 trillion parameters and a 1 million-token context window. The release marks another major milestone in open AI, highlighting China\u2019s rapid progress in frontier AI development and intensifying global competition with leading U.S. AI companies. [...] Google has launched Gemini 3, its most advanced AI model yet, along with Antigravity, a new agent-first platform that lets AI autonomously plan and execute complex tasks. Together, they elevate learning, coding, and workflow automation with enhanced reasoning and multimodal capabilities. [...] MIT researchers have developed a new framework, simplifying image generation into a single step. The team enhanced existing models like Stable Diffusion, by demonstrating the new framework's ability to quickly create high-quality visual content.\n\nStability AI presented the latest advancement in image generative AI models \u2013 Stable Diffusion 3. Its expanded parameter range and diffusion transformer architecture ensure smooth generation of comple",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "An Arabic and English LLM was released in late August. The open-source model Jais was released in partnership between G42's Inception, Mohamed bin Zayed University of Artificial Intelligence, and Cerebras Systems. Jais is not the first open-source language model to emer",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] Qwen 2.5 Max by Alibaba: On January 29, 2025, Alibaba unveiled its latest artificial intelligence model, Qwen 2.5-Max, asserting that it surpasses leading AI models such as OpenAI\u2019s GPT-4o, DeepSeek-V3, and Meta\u2019s Llama-3.1-405B in various performance benchmarks. [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Whatever you do with AI, don\u2019t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "http://arxiv.org/abs/2611.37957v1",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "url": "http://arxiv.org/abs/2611.37955v1",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "url": "http://arxiv.org/abs/2611.37953v1",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Native Position Reindexing for Sparse Attention",
+      "url": "http://arxiv.org/abs/2611.37952v1",
+      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2611.37948v1",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Agnostic Online Learning with Reliable Abstention",
+      "url": "http://arxiv.org/abs/2611.37947v1",
+      "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversa...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "url": "http://arxiv.org/abs/2611.37942v1",
+      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "url": "http://arxiv.org/abs/2611.37941v1",
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangeme...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+      "url": "http://arxiv.org/abs/2611.37938v1",
+      "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time,...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "http://arxiv.org/abs/2611.37936v1",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 241735",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 659285",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini. Downloads: 4246128",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "HN Score: 402. Comments: 152",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "HN Score: 442. Comments: 118",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "summary": "HN Score: 485. Comments: 412",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "summary": "HN Score: 881. Comments: 405",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "summary": "HN Score: 111. Comments: 16",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
