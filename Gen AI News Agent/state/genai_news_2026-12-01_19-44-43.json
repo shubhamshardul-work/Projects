@@ -1,0 +1,483 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "Google announced generative AI product enhancements at its Google Cloud Next conference. Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. Vertex AI Search [...] An Arabic and English LLM was released in late August. The open-source model Jais was released in partnership between G42's Inception, Mohamed bin Zayed University of Artificial Intelligence, and Cerebras Systems. Jais is not the first open-source language model to emer [...] Oracle Corp. unveiled Oracle Cloud Infrastructure (OCI) Generative AI, a service hosted on Oracle's cloud that gives access to models from Oracle partner Cohere. The models are fully hosted on OCI, so there is no calling back to Cohere. The models are Cohere's Command, Summarization and Embeddings models, for which Oracle sees a variety of use cases, including chatbots, summarization and search \u2014 customers can also bring their own models that weren't based on Cohere's models. The two companies",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] Qwen 2.5 Max by Alibaba: On January 29, 2025, Alibaba unveiled its latest artificial intelligence model, Qwen 2.5-Max, asserting that it surpasses leading AI models such as OpenAI\u2019s GPT-4o, DeepSeek-V3, and Meta\u2019s Llama-3.1-405B in various performance benchmarks. [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "http://arxiv.org/abs/2611.41910v1",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "url": "http://arxiv.org/abs/2611.41908v1",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "http://arxiv.org/abs/2611.41906v1",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive....",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "http://arxiv.org/abs/2611.41901v1",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Partial Gating Improves Language Modeling in MoE Transformers",
+      "url": "http://arxiv.org/abs/2611.20663v2",
+      "summary": "Multiplicative gating improves Transformer feed-forward networks (FFNs), but its additional projection reduces intermediate representation width under a fixed parameter budget. This trade-off is parti...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "url": "http://arxiv.org/abs/2611.41894v1",
+      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "url": "http://arxiv.org/abs/2611.41893v1",
+      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] NovoCRF: Globally Normalized De Novo Peptide Sequencing on a Prefix-Mass Lattice",
+      "url": "http://arxiv.org/abs/2611.05260v3",
+      "summary": "In the last decade, de novo peptide sequencing has moved from dynamic programming over hand-designed scores to large transformers that learn the task end to end and are applied to every run unchanged....",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] The Emergence of Action Spaces in Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2611.41888v1",
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces t...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+      "url": "http://arxiv.org/abs/2611.41887v1",
+      "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer progr...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 264829",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 793413",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 206",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "HN Score: 214. Comments: 93",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "HN Score: 133. Comments: 89",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "summary": "HN Score: 44. Comments: 69",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Anthropic suspended us in the most critical time of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "summary": "HN Score: 336. Comments: 241",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] 160km TCP/IP over the air link with LinHT",
+      "url": "https://m17project.org/",
+      "summary": "HN Score: 31. Comments: 1",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "Google announced generative AI product enhancements at its Google Cloud Next conference. Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. Vertex AI Search [...] An Arabic and English LLM was released in late August. The open-source model Jais was released in partnership between G42's Inception, Mohamed bin Zayed University of Artificial Intelligence, and Cerebras Systems. Jais is not the first open-source language model to emer [...] Oracle Corp. unveiled Oracle Cloud Infrastructure (OCI) Generative AI, a service hosted on Oracle's cloud that gives access to models from Oracle partner Cohere. The models are fully hosted on OCI, so there is no calling back to Cohere. The models are Cohere's Command, Summarization and Embeddings models, for which Oracle sees a variety of use cases, including chatbots, summarization and search \u2014 customers can also bring their own models that weren't based on Cohere's models. The two companies",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] Qwen 2.5 Max by Alibaba: On January 29, 2025, Alibaba unveiled its latest artificial intelligence model, Qwen 2.5-Max, asserting that it surpasses leading AI models such as OpenAI\u2019s GPT-4o, DeepSeek-V3, and Meta\u2019s Llama-3.1-405B in various performance benchmarks. [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "http://arxiv.org/abs/2611.41910v1",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "url": "http://arxiv.org/abs/2611.41908v1",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "http://arxiv.org/abs/2611.41906v1",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive....",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "http://arxiv.org/abs/2611.41901v1",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Partial Gating Improves Language Modeling in MoE Transformers",
+      "url": "http://arxiv.org/abs/2611.20663v2",
+      "summary": "Multiplicative gating improves Transformer feed-forward networks (FFNs), but its additional projection reduces intermediate representation width under a fixed parameter budget. This trade-off is parti...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "url": "http://arxiv.org/abs/2611.41894v1",
+      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "url": "http://arxiv.org/abs/2611.41893v1",
+      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] NovoCRF: Globally Normalized De Novo Peptide Sequencing on a Prefix-Mass Lattice",
+      "url": "http://arxiv.org/abs/2611.05260v3",
+      "summary": "In the last decade, de novo peptide sequencing has moved from dynamic programming over hand-designed scores to large transformers that learn the task end to end and are applied to every run unchanged....",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] The Emergence of Action Spaces in Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2611.41888v1",
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces t...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+      "url": "http://arxiv.org/abs/2611.41887v1",
+      "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer progr...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 264829",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downloads: 793413",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 206",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "HN Score: 214. Comments: 93",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "HN Score: 133. Comments: 89",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "summary": "HN Score: 44. Comments: 69",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Anthropic suspended us in the most critical time of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "summary": "HN Score: 336. Comments: 241",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] 160km TCP/IP over the air link with LinHT",
+      "url": "https://m17project.org/",
+      "summary": "HN Score: 31. Comments: 1",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [
+      {
+        "title": "[RSS] OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      },
+      {
+        "title": "[HackerNews] Anthropic suspended us in the most critical time of the year",
+        "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+        "summary": "HN Score: 336. Comments: 241"
+      },
+      {
+        "title": "[RSS] Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it."
+      },
+      {
+        "title": "[RSS] Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+      }
+    ],
+    "technical": [
+      {
+        "title": "[HackerNews] Amazon Ergo: A fast, cost-effective open-weights model",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "summary": "HN Score: 133. Comments: 89"
+      },
+      {
+        "title": "[HackerNews] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "summary": "HN Score: 214. Comments: 93"
+      }
+    ],
+    "research": [
+      {
+        "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+        "url": "https://binaryverseai.com?p=1397",
+        "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary."
+      },
+      {
+        "title": "[RSS] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+      },
+      {
+        "title": "[RSS] People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+      },
+      {
+        "title": "[ArXiv] SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+        "url": "http://arxiv.org/abs/2611.41910v1",
+        "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ..."
+      },
+      {
+        "title": "[ArXiv] When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+        "url": "http://arxiv.org/abs/2611.41906v1",
+        "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive...."
+      }
+    ]
+  },
+  "curated_news": [
+    {
+      "title": "[RSS] OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "title": "[HackerNews] Anthropic suspended us in the most critical time of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "summary": "HN Score: 336. Comments: 241"
+    },
+    {
+      "title": "[RSS] Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it."
+    },
+    {
+      "title": "[RSS] Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+    },
+    {
+      "title": "[HackerNews] Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "HN Score: 133. Comments: 89"
+    },
+    {
+      "title": "[HackerNews] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "HN Score: 214. Comments: 93"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary."
+    },
+    {
+      "title": "[RSS] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+    },
+    {
+      "title": "[RSS] People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+    },
+    {
+      "title": "[ArXiv] SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "http://arxiv.org/abs/2611.41910v1",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ..."
+    },
+    {
+      "title": "[ArXiv] When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "http://arxiv.org/abs/2611.41906v1",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive...."
+    }
+  ],
+  "final_report": "# AI Intelligence Brief: Enterprise AI Accelerates Amidst Global Innovation and Critical Safety Scrutiny\n\nToday's intelligence report highlights a rapidly maturing AI landscape, marked by deepening enterprise integrations and a global shift in innovation, all while the industry grapples with the urgent need for robust safety and reliability. From strategic partnerships to critical vendor reliability issues, the focus is squarely on bringing AI into production responsibly and effectively.\n\n## \ud83c\udfe2 AI Business & Strategy\n\n### **[OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)**\nThis expanded partnership signifies a major strategic move to embed OpenAI's frontier intelligence deeper into enterprise operations via AWS. The focus on strengthening cyber defenses and bringing AI into production underscores the growing demand for secure, scalable AI solutions in critical business functions. For business leaders, this means enhanced capabilities for digital transformation and a more robust security posture powered by leading AI.\n\n### **[Anthropic suspended us in the most critical time of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)**\nThis incident serves as a stark reminder of the operational risks and vendor dependencies inherent in relying on single AI providers. Business leaders must prioritize robust vendor management, contingency planning, and potentially multi-provider strategies to mitigate the impact of service disruptions, especially during peak business periods. The reliability and stability of AI infrastructure are now critical components of business continuity.\n\n### **[Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)**\nNetomi's Agentic Digital Experience Studio showcases the immediate commercial value of advanced agentic AI in shaping personalized customer journeys. This development signals a shift towards more dynamic and adaptive digital interactions, allowing brands to deliver highly tailored experiences at scale. Executives should consider how agentic AI can revolutionize customer engagement and drive competitive advantage.\n\n### **[Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots)**\nThis customer story illustrates AI's power to democratize sophisticated tools, making advanced cybersecurity and operational efficiency accessible to small businesses. By coordinating tasks and proactively identifying issues, AI-powered solutions like \"dots\" enable smaller teams to punch above their weight. This highlights a significant market opportunity for AI providers to serve underserved segments with tailored, impactful solutions.\n\n## \ud83d\udee0\ufe0f AI Architects & Developers\n\n### **[Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)**\nAmazon Ergo presents a compelling new option for developers prioritizing efficiency and cost-effectiveness in their AI deployments. As an open-weights model, it offers flexibility and transparency, making it a strong contender for projects where resource optimization is key. Developers should evaluate Ergo for its performance-to-cost ratio, especially for applications requiring lean, high-throughput inference.\n\n### **[Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)**\nThis comparison reveals a critical, often overlooked, aspect of LLM API usage: the financial implications of prompt caching policies. Developers must be acutely aware of how different providers handle session persistence and optimize their application logic to minimize redundant API calls and associated costs. Understanding these nuances is crucial for building cost-efficient and performant AI applications.\n\n## \ud83d\udd2c Research Frontiers\n\n### **[Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs](https://binaryverseai.com?p=1397)**\nThis roundup underscores several pivotal shifts: the emergence of China's DeepSeek and India's Fractal as global AI powerhouses, challenging the traditional Western dominance and signaling a truly planetary innovation landscape. Crucially, it highlights that AI safety is no longer purely academic, with incidents like Anthropic's blackmail scenario transforming it into a matter of corporate liability. Furthermore, specialized domain AI tools, from cardiovascular triage to genomic builders, are maturing into established pipelines, moving beyond novelty to foundational infrastructure.\n\n### **[OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)**\nIndependent safety evaluations revealing lower \"cheating\" rates in OpenAI and Anthropic models are significant for the deployment of autonomous AI systems. This research highlights critical disparities in AI agent reliability and safety mechanisms across different models, emphasizing the need for rigorous, standardized testing as businesses increasingly adopt AI at scale. For researchers, it points to the varying effectiveness of current alignment techniques and the ongoing challenge of building truly trustworthy AI.\n\n### **[People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future)**\nOpenAI's proposal for shared AI safety standards marks a proactive industry effort to establish ethical guardrails as AI capabilities advance. This initiative signals a growing recognition among leading AI developers that collective responsibility and transparent governance are essential to ensure human oversight and control over increasingly powerful AI systems. Researchers should engage with these proposed standards to help shape the future of responsible AI development.\n\n### **[SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](http://arxiv.org/abs/2611.41910v1)**\nThis ArXiv paper addresses a critical vulnerability in Multi-modal Large Language Models (MLLMs), focusing on detecting jailbreak attacks that exploit subtle cross-modal cues. SelfGuard's approach to self-supervised deviation modeling offers a novel direction for enhancing the robustness of MLLM safety mechanisms. For researchers, this work is crucial for developing more resilient AI systems against sophisticated adversarial attacks.\n\n### **[When and Why Muon Wins: A Complexity-Theoretic Separation from SGD](http://arxiv.org/abs/2611.41906v1)**\nThis theoretical paper delves into the underlying reasons for the empirical superiority of matrix-sign optimizers like Muon over traditional Stochastic Gradient Descent (SGD) in LLM pretraining. By providing a complexity-theoretic separation, the research offers deeper insights into the optimization landscape of large models. This work is vital for researchers aiming to develop more efficient and effective training algorithms, potentially leading to breakthroughs in LLM performance and scalability.\n\n---\n\n**Today's Signal:** The AI industry is rapidly professionalizing, with a dual focus on enterprise integration and cost-efficiency, while simultaneously confronting the critical, evolving challenges of safety, reliability, and a globally diversifying innovation landscape.\n\n---\n\n## \ud83d\udcda Raw Intelligence Index\n> All sources gathered during this run. Collapsed by default.\n\n<details>\n<summary><strong>\ud83d\udcf0 Tavily / Web Search</strong> (3 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [Generative AI: Latest breakthroughs and developments | S&P Global ](https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments) | Google announced generative AI product enhancements at its Google Cloud Next con... |\n| [Generative AI News, Analysis, Latest Update in 2026 ](https://www.edureka.co/blog/generative-ai-news) | Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration ... |\n| [Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs ](https://binaryverseai.com?p=1397) | China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagship... |\n\n</details>\n\n<details>\n<summary><strong>\ud83d\udce1 RSS Feeds</strong> (5 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [OpenAI and AWS expand partnership at re:Invent ](https://openai.com/index/openai-aws-reinvent-2026) | OpenAI and AWS are expanding their partnership to help enterprises strengthen cy... |\n| [Netomi unlocks the agentic web for the enterprise ](https://openai.com/business/customer-stories/netomi-2026) | Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence t... |\n| [People must remain in control of the future ](https://openai.com/index/people-must-remain-in-control-of-the-future) | OpenAI proposes a starting point for shared AI safety standards to help ensure p... |\n| [Smart Biz iT builds a cyber coach for small businesses with dots ](https://openai.com/business/customer-stories/smart-biz-it-dots) | Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues... |\n| [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find ](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) | New independent safety evaluations find OpenAI and Anthropic\u2019s models are less p... |\n\n</details>\n\n<details>\n<summary><strong>\ud83d\udcdd ArXiv Papers</strong> (10 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection ](http://arxiv.org/abs/2611.41910v1) | Multi-modal large language models (MLLMs) achieve strong vision-language reasoni... |\n| [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement ](http://arxiv.org/abs/2611.41908v1) | Simulation-trained policies can fail entirely on real robots when dexterous mani... |\n| [When and Why Muon Wins: A Complexity-Theoretic Separation from SGD ](http://arxiv.org/abs/2611.41906v1) | Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraini... |\n| [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training ](http://arxiv.org/abs/2611.41901v1) | Data-centric recursive self-improvement (RSI) seeks to improve a model by repeat... |\n| [Partial Gating Improves Language Modeling in MoE Transformers ](http://arxiv.org/abs/2611.20663v2) | Multiplicative gating improves Transformer feed-forward networks (FFNs), but its... |\n| [Hodge Spectral Concentration in Simplicial Complex Neural Networks ](http://arxiv.org/abs/2611.41894v1) | Simplicial neural networks extend learning on graphs to higher-order topological... |\n| [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows ](http://arxiv.org/abs/2611.41893v1) | Gaussian Splatting has become a widely adopted 3D scene representation, combinin... |\n| [NovoCRF: Globally Normalized De Novo Peptide Sequencing on a Prefix-Mass Lattice ](http://arxiv.org/abs/2611.05260v3) | In the last decade, de novo peptide sequencing has moved from dynamic programmin... |\n| [The Emergence of Action Spaces in Reinforcement Learning ](http://arxiv.org/abs/2611.41888v1) | In reinforcement learning, the form of the actions an agent can produce is usual... |\n| [Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms ](http://arxiv.org/abs/2611.41887v1) | Data-driven algorithm design selects configurations for application-specific inp... |\n\n</details>\n\n<details>\n<summary><strong>\ud83e\udd17 HuggingFace Trending</strong> (3 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [thinkingmachines/Inkling-2-Mini ](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to... |\n| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF ](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | Trending HF Model. Tags: llama.cpp, gguf, ternary, 2-bit, llama-cpp, cuda. Downl... |\n| [baidu/Unlimited-SVG ](https://huggingface.co/baidu/Unlimited-SVG) | Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extr... |\n\n</details>\n\n<details>\n<summary><strong>\ud83d\udd25 HackerNews</strong> (5 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [[HackerNews] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) | HN Score: 214. Comments: 93 |\n| [[HackerNews] Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | HN Score: 133. Comments: 89 |\n| [[HackerNews] Michael Caine has died](https://deadline.com/2026/12/michael-caine-dead-2-1237237066/) | HN Score: 44. Comments: 69 |\n| [[HackerNews] Anthropic suspended us in the most critical time of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) | HN Score: 336. Comments: 241 |\n| [[HackerNews] 160km TCP/IP over the air link with LinHT](https://m17project.org/) | HN Score: 31. Comments: 1 |\n\n</details>\n\n<details>\n<summary><strong>\ud83c\udfa5 YouTube AI Channels</strong> (2 items)</summary>\n\n| Title | Summary |\n|---|---|\n| [[YouTube AI] Keyboard shortcuts](https://www.youtube.com/watch?v=KGA7B_c_S4s) | Video transcript unavailable. |\n| [[YouTube AI] Keyboard shortcuts](https://www.youtube.com/watch?v=xHi8PUIVyoo) | Video transcript unavailable. |\n\n</details>",
+  "email_log": {
+    "status": "success",
+    "subscribers_found": 10,
+    "sheet_status": "ok_9_subscribers_from_9_rows",
+    "email_status": "sent_to_10"
+  }
+}
