@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] Qwen 2.5 Max by Alibaba: On January 29, 2025, Alibaba unveiled its latest artificial intelligence model, Qwen 2.5-Max, asserting that it surpasses leading AI models such as OpenAI\u2019s GPT-4o, DeepSeek-V3, and Meta\u2019s Llama-3.1-405B in various performance benchmarks. [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News - Everything You Need to Know",
+      "url": "https://wp.me/PcfrQp-1Y8",
+      "summary": "7. Google Launches Veo and Imagen 3 for Enterprise AI Content Creation\n\nGoogle released new generative AI models Veo and Imagen 3 for its cloud services, focusing on enterprise content creation.\n\nTakeaway: Businesses now have more tools to create AI-generated videos and images quickly and at scale.\n\n8. Agentic AI and Open Source Trends Emerge\n\nNew generative AI trends include agentic AI (AI that autonomously takes actions), hyper-personalized content, and more open-source releases.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source": "https://openai.com/blog/rss.xml"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "http://arxiv.org/abs/2612.02456v1",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.02448v1",
+      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level,...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] WASD: Writing Agents Steer Dreams",
+      "url": "http://arxiv.org/abs/2612.02446v1",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "url": "http://arxiv.org/abs/2612.02447v1",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "http://arxiv.org/abs/2612.02442v1",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "url": "http://arxiv.org/abs/2612.02437v1",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "url": "http://arxiv.org/abs/2612.02436v1",
+      "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "url": "http://arxiv.org/abs/2612.02432v1",
+      "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "http://arxiv.org/abs/2612.02431v1",
+      "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistent...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "url": "http://arxiv.org/abs/2612.02428v1",
+      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a vi...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 3035",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 5610",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 286752",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "HN Score: 395. Comments: 91",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "HN Score: 487. Comments: 313",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "HN Score: 118. Comments: 93",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "url": "https://therightsmonster.org/",
+      "summary": "HN Score: 33. Comments: 33",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "summary": "HN Score: 132. Comments: 145",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] Qwen 2.5 Max by Alibaba: On January 29, 2025, Alibaba unveiled its latest artificial intelligence model, Qwen 2.5-Max, asserting that it surpasses leading AI models such as OpenAI\u2019s GPT-4o, DeepSeek-V3, and Meta\u2019s Llama-3.1-405B in various performance benchmarks. [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News - Everything You Need to Know",
+      "url": "https://wp.me/PcfrQp-1Y8",
+      "summary": "7. Google Launches Veo and Imagen 3 for Enterprise AI Content Creation\n\nGoogle released new generative AI models Veo and Imagen 3 for its cloud services, focusing on enterprise content creation.\n\nTakeaway: Businesses now have more tools to create AI-generated videos and images quickly and at scale.\n\n8. Agentic AI and Open Source Trends Emerge\n\nNew generative AI trends include agentic AI (AI that autonomously takes actions), hyper-personalized content, and more open-source releases.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[ArXiv] Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "http://arxiv.org/abs/2612.02456v1",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.02448v1",
+      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level,...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] WASD: Writing Agents Steer Dreams",
+      "url": "http://arxiv.org/abs/2612.02446v1",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "url": "http://arxiv.org/abs/2612.02447v1",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "http://arxiv.org/abs/2612.02442v1",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "url": "http://arxiv.org/abs/2612.02437v1",
+      "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "url": "http://arxiv.org/abs/2612.02436v1",
+      "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "url": "http://arxiv.org/abs/2612.02432v1",
+      "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "http://arxiv.org/abs/2612.02431v1",
+      "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistent...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "url": "http://arxiv.org/abs/2612.02428v1",
+      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a vi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 3035",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 5610",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 286752",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "HN Score: 395. Comments: 91",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "HN Score: 487. Comments: 313",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "HN Score: 118. Comments: 93",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+      "url": "https://therightsmonster.org/",
+      "summary": "HN Score: 33. Comments: 33",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "summary": "HN Score: 132. Comments: 145",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
