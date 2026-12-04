@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] OpenAI\u2019s Frantic Pace of Releases and the Generative AI Short Innovation Cycles",
+      "url": "https://thesequence.substack.com/p/openais-frantic-pace-of-releases",
+      "summary": "#### NVIDIA Generative AI Releases\n\nNVIDIA announced a series of software and hardware releases designed to empower generative AI applications \u2014> Read more.\n\n#### Stable Diffusion Reimagine\n\nStability AI released Stable Diffusion Reimagine, a tool that allow users to create multiple variations of an image without preset limits \u2014> Read more.\n\n#### LangFlow\n\nThis very cool open source project enables a user interface for the increasingly popular LangChain LLM framework \u2014> Read more. [...] OpenAI released ChatGPT plugin, an extensibility framework that allows ChatGPT access external information sources \u2014> Read more.\n\n#### Bard\n\nGoogle announced a limited beta of Bard, its ChatGPT competitor \u2014> Read more.\n\n#### Copilot X\n\nGitHub unveiled CoPilot X, the new versions of its generative AI powered assistant based on OpenAI\u2019s Codex model \u2014> Read more.\n\n#### GPT-4 in Azure\n\nMicrosoft unveiled the anticipated release of GPT-4 in the Azure cloud \u2014> Read more. [...] OpenAI was not the only company with impressive releases in the generative AI space. Google released its anticipated version of its ChatGPT competitor, Bard. Microsoft unveiled the next version of GitHub Copilot. NVIDIA has a mount of generative AI announcements at its GTC conference and Adobe unveiled a new generative AI platform called Firefly. Just another week in the generative AI space.\n\n### \ud83d\udd0e ML Research\n\n(this week we added more details about the papers)\n\nBLIP-2",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm\u2019s prior work while keeping legal judgment in their hands.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "https://openai.com/blog/rss.xml"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Reading Orientation from Quantum Subspace Encodings",
+      "url": "http://arxiv.org/abs/2612.05547v1",
+      "summary": "Grassmann manifold features represent a set of $k$ vectors by the subspace they span and are used in machine learning. On a quantum computer this subspace can be encoded as a $k$-fermion state whose a...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+      "url": "http://arxiv.org/abs/2612.05544v1",
+      "summary": "Synthetic audiences built on large language models (LLMs) can complement human research in marketing, yet it remains unclear what kinds of human data and how much are needed for faithful simulation. W...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
+      "url": "http://arxiv.org/abs/2612.05542v1",
+      "summary": "This study introduces Mathematical AI-Feedback Maps, instructor-architected diagnostic flowcharts in which the points of logical divergence are predefined by the instructor and rendered for individual...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data",
+      "url": "http://arxiv.org/abs/2612.05538v1",
+      "summary": "Electronic health records (EHRs) have enabled AI-assisted early disease prediction. Most approaches apply consensus definitions to future clinical values and train models to predict the resulting labe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Approximating velocity fields with planted point attractors via Neural-ODE for classification purposes",
+      "url": "http://arxiv.org/abs/2606.23550v4",
+      "summary": "In this work, Neural ODEs equipped with a curated collection of equilibrium points have been successfully employed for classification tasks. The planted fixed points serve as indicators for the target...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Post-Hoc Uncertainty-Aware Explanations for Deployed Power Quality Disturbance Classifiers via Laplace Approximation",
+      "url": "http://arxiv.org/abs/2604.13658v3",
+      "summary": "Deep learning classifiers achieve high accuracy in power quality disturbance (PQD) recognition, but deterministic explanation methods return a single attribution map and provide no measure of its unce...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Beyond Character Accuracy: Rewarding Complete Text in Infographic Image Generation",
+      "url": "http://arxiv.org/abs/2612.05535v1",
+      "summary": "Reliable infographic generation requires each requested text item to be rendered exactly as specified, with the correct number of occurrences and no extra text. Yet high character-level scores can con...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot",
+      "url": "http://arxiv.org/abs/2612.05532v1",
+      "summary": "As students increasingly rely on AI chatbots to support their learning, teachers lose visibility over classroom activities and struggle to detect when a student's questions drift from the ongoing acti...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+      "url": "http://arxiv.org/abs/2612.05531v1",
+      "summary": "Large language models (LLMs) are used to detect vulnerabilities and review security patches. In both tasks, a model may judge code safe because it contains a security check, or guard, without examinin...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+      "url": "http://arxiv.org/abs/2612.05529v1",
+      "summary": "AI agents can now perform much of the work that once required domain expertise, but being able to perform a task does not make it delegable. We ask what determines whether expert work can be delegated...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 10312",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 20060",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 300528",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "HN Score: 178. Comments: 115",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": "HN Score: 555. Comments: 452",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": "HN Score: 702. Comments: 243",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "HN Score: 345. Comments: 58",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "HN Score: 435. Comments: 149",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] OpenAI\u2019s Frantic Pace of Releases and the Generative AI Short Innovation Cycles",
+      "url": "https://thesequence.substack.com/p/openais-frantic-pace-of-releases",
+      "summary": "#### NVIDIA Generative AI Releases\n\nNVIDIA announced a series of software and hardware releases designed to empower generative AI applications \u2014> Read more.\n\n#### Stable Diffusion Reimagine\n\nStability AI released Stable Diffusion Reimagine, a tool that allow users to create multiple variations of an image without preset limits \u2014> Read more.\n\n#### LangFlow\n\nThis very cool open source project enables a user interface for the increasingly popular LangChain LLM framework \u2014> Read more. [...] OpenAI released ChatGPT plugin, an extensibility framework that allows ChatGPT access external information sources \u2014> Read more.\n\n#### Bard\n\nGoogle announced a limited beta of Bard, its ChatGPT competitor \u2014> Read more.\n\n#### Copilot X\n\nGitHub unveiled CoPilot X, the new versions of its generative AI powered assistant based on OpenAI\u2019s Codex model \u2014> Read more.\n\n#### GPT-4 in Azure\n\nMicrosoft unveiled the anticipated release of GPT-4 in the Azure cloud \u2014> Read more. [...] OpenAI was not the only company with impressive releases in the generative AI space. Google released its anticipated version of its ChatGPT competitor, Bard. Microsoft unveiled the next version of GitHub Copilot. NVIDIA has a mount of generative AI announcements at its GTC conference and Adobe unveiled a new generative AI platform called Firefly. Just another week in the generative AI space.\n\n### \ud83d\udd0e ML Research\n\n(this week we added more details about the papers)\n\nBLIP-2",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm\u2019s prior work while keeping legal judgment in their hands.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[ArXiv] Reading Orientation from Quantum Subspace Encodings",
+      "url": "http://arxiv.org/abs/2612.05547v1",
+      "summary": "Grassmann manifold features represent a set of $k$ vectors by the subspace they span and are used in machine learning. On a quantum computer this subspace can be encoded as a $k$-fermion state whose a...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+      "url": "http://arxiv.org/abs/2612.05544v1",
+      "summary": "Synthetic audiences built on large language models (LLMs) can complement human research in marketing, yet it remains unclear what kinds of human data and how much are needed for faithful simulation. W...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
+      "url": "http://arxiv.org/abs/2612.05542v1",
+      "summary": "This study introduces Mathematical AI-Feedback Maps, instructor-architected diagnostic flowcharts in which the points of logical divergence are predefined by the instructor and rendered for individual...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data",
+      "url": "http://arxiv.org/abs/2612.05538v1",
+      "summary": "Electronic health records (EHRs) have enabled AI-assisted early disease prediction. Most approaches apply consensus definitions to future clinical values and train models to predict the resulting labe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Approximating velocity fields with planted point attractors via Neural-ODE for classification purposes",
+      "url": "http://arxiv.org/abs/2606.23550v4",
+      "summary": "In this work, Neural ODEs equipped with a curated collection of equilibrium points have been successfully employed for classification tasks. The planted fixed points serve as indicators for the target...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Post-Hoc Uncertainty-Aware Explanations for Deployed Power Quality Disturbance Classifiers via Laplace Approximation",
+      "url": "http://arxiv.org/abs/2604.13658v3",
+      "summary": "Deep learning classifiers achieve high accuracy in power quality disturbance (PQD) recognition, but deterministic explanation methods return a single attribution map and provide no measure of its unce...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Beyond Character Accuracy: Rewarding Complete Text in Infographic Image Generation",
+      "url": "http://arxiv.org/abs/2612.05535v1",
+      "summary": "Reliable infographic generation requires each requested text item to be rendered exactly as specified, with the correct number of occurrences and no extra text. Yet high character-level scores can con...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot",
+      "url": "http://arxiv.org/abs/2612.05532v1",
+      "summary": "As students increasingly rely on AI chatbots to support their learning, teachers lose visibility over classroom activities and struggle to detect when a student's questions drift from the ongoing acti...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+      "url": "http://arxiv.org/abs/2612.05531v1",
+      "summary": "Large language models (LLMs) are used to detect vulnerabilities and review security patches. In both tasks, a model may judge code safe because it contains a security check, or guard, without examinin...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+      "url": "http://arxiv.org/abs/2612.05529v1",
+      "summary": "AI agents can now perform much of the work that once required domain expertise, but being able to perform a task does not make it delegable. We ask what determines whether expert work can be delegated...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 10312",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 20060",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe. Downloads: 300528",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "HN Score: 178. Comments: 115",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": "HN Score: 555. Comments: 452",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": "HN Score: 702. Comments: 243",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "HN Score: 345. Comments: 58",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "HN Score: 435. Comments: 149",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
