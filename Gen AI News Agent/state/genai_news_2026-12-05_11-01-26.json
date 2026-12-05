@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Expanding AI access for California\u2019s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"\n",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Agentic Geometric Perception",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Linear? Representation? Hypothesis?",
+      "url": "http://arxiv.org/abs/2612.06321v1",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning to Learn Experiential Knowledge",
+      "url": "http://arxiv.org/abs/2612.06319v1",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+      "url": "http://arxiv.org/abs/2610.18727v5",
+      "summary": "Natural Language Autoencoders (NLAs) pair an Activation Verbaliser (AV), which writes an English explanation of a monitored language model's activation, with an Activation Reconstructor (AR), which ma...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sphere Encoders for One-Step Text-to-Image Generation",
+      "url": "http://arxiv.org/abs/2612.06311v1",
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2612.06308v1",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "url": "http://arxiv.org/abs/2612.06309v1",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $\u03c7$ as a reservoir in its own right, not as an approximation of the original quantum reservoi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "url": "http://arxiv.org/abs/2612.06305v1",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 33535",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 17772",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 23118",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "summary": "HN Score: 617. Comments: 295",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "HN Score: 906. Comments: 620",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "HN Score: 137. Comments: 93",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "summary": "HN Score: 195. Comments: 33",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "HN Score: 203. Comments: 125",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "China\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.\n\n### 10. Are AI-powered robots becoming mainstream in sports and education? [...] Anthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow.\n\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability. [...] - Domain AI is Maturing \u2013 Cardiovascular triage tools, prostate-cancer stratifiers, and genomic 3-D builders barely register as novelties now. They\u2019re pipelines. That\u2019s real AI advancements.\n- Global Center of Gravity Shifts \u2013 DeepSeek in China and Fractal in India deliver headline models. The old east-versus-west narrative is dated; Generative AI news is now genuinely planetary.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Expanding AI access for California\u2019s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"\n",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Agentic Geometric Perception",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Linear? Representation? Hypothesis?",
+      "url": "http://arxiv.org/abs/2612.06321v1",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning to Learn Experiential Knowledge",
+      "url": "http://arxiv.org/abs/2612.06319v1",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+      "url": "http://arxiv.org/abs/2610.18727v5",
+      "summary": "Natural Language Autoencoders (NLAs) pair an Activation Verbaliser (AV), which writes an English explanation of a monitored language model's activation, with an Activation Reconstructor (AR), which ma...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sphere Encoders for One-Step Text-to-Image Generation",
+      "url": "http://arxiv.org/abs/2612.06311v1",
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2612.06308v1",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "url": "http://arxiv.org/abs/2612.06309v1",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $\u03c7$ as a reservoir in its own right, not as an approximation of the original quantum reservoi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "url": "http://arxiv.org/abs/2612.06305v1",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 33535",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 17772",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu, vision-language. Downloads: 23118",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "summary": "HN Score: 617. Comments: 295",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "HN Score: 906. Comments: 620",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "HN Score: 137. Comments: 93",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "summary": "HN Score: 195. Comments: 33",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "HN Score: 203. Comments: 125",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
