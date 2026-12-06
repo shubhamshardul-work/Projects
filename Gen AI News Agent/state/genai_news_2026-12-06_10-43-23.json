@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line. [...] ## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "The first chatbots approved under China's new regulatory framework were released in late August. Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already [...] Google announced generative AI product enhancements at its Google Cloud Next conference. Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. Vertex AI Search [...] Microsoft announced the unification of many of its AI investments in Microsoft Copilot. Available initially in Windows 11, and for Microsoft 365 web browsers Edge and Bing in autumn, the AI \"companion\" is designed as a conversational interface that can respond to queries \u2014 informed by both web and corporate data \u2014 and take actions. The company says Bing will add support for text-image model DALL.E 3. OpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Expanding AI access for California\u2019s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Agentic Geometric Perception",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Linear? Representation? Hypothesis?",
+      "url": "http://arxiv.org/abs/2612.06321v1",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning to Learn Experiential Knowledge",
+      "url": "http://arxiv.org/abs/2612.06319v1",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+      "url": "http://arxiv.org/abs/2610.18727v5",
+      "summary": "Natural Language Autoencoders (NLAs) pair an Activation Verbaliser (AV), which writes an English explanation of a monitored language model's activation, with an Activation Reconstructor (AR), which ma...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sphere Encoders for One-Step Text-to-Image Generation",
+      "url": "http://arxiv.org/abs/2612.06311v1",
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2612.06308v1",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "url": "http://arxiv.org/abs/2612.06309v1",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $\u03c7$ as a reservoir in its own right, not as an approximation of the original quantum reservoi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "url": "http://arxiv.org/abs/2612.06305v1",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 102783",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 22534",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 11246009",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "HN Score: 239. Comments: 69",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "HN Score: 1112. Comments: 746",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "summary": "HN Score: 176. Comments: 70",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "summary": "HN Score: 205. Comments: 69",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "summary": "HN Score: 63. Comments: 12",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line. [...] ## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com?p=1397",
+      "summary": "China\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] OpenAI\u2019s autonomous browsing agent, Operator, ditched GPT-4o in favor of the o3 reasoning engine. Benchmark scores jumped across the board and safety guardrails tightened. The agent now double-checks 94 percent of anything sensitive before clicking, and it refuses 100 percent of financial actions unless you green-light them.\n\nThat is a practical stride in Newest AI tech. It shows how iterative model swaps can upgrade an application\u2019s IQ without rewriting a single product line.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "The first chatbots approved under China's new regulatory framework were released in late August. Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already [...] Google announced generative AI product enhancements at its Google Cloud Next conference. Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. Vertex AI Search [...] Microsoft announced the unification of many of its AI investments in Microsoft Copilot. Available initially in Windows 11, and for Microsoft 365 web browsers Edge and Bing in autumn, the AI \"companion\" is designed as a conversational interface that can respond to queries \u2014 informed by both web and corporate data \u2014 and take actions. The company says Bing will add support for text-image model DALL.E 3. OpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Expanding AI access for California\u2019s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Agentic Geometric Perception",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Linear? Representation? Hypothesis?",
+      "url": "http://arxiv.org/abs/2612.06321v1",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning to Learn Experiential Knowledge",
+      "url": "http://arxiv.org/abs/2612.06319v1",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] On the Monitorability of Natural Language Autoencoders through the Lens of Emergent Communication",
+      "url": "http://arxiv.org/abs/2610.18727v5",
+      "summary": "Natural Language Autoencoders (NLAs) pair an Activation Verbaliser (AV), which writes an English explanation of a monitored language model's activation, with an Activation Reconstructor (AR), which ma...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sphere Encoders for One-Step Text-to-Image Generation",
+      "url": "http://arxiv.org/abs/2612.06311v1",
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2612.06308v1",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "url": "http://arxiv.org/abs/2612.06309v1",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $\u03c7$ as a reservoir in its own right, not as an approximation of the original quantum reservoi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "url": "http://arxiv.org/abs/2612.06305v1",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 102783",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 22534",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 11246009",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "HN Score: 239. Comments: 69",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "HN Score: 1112. Comments: 746",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "summary": "HN Score: 176. Comments: 70",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "summary": "HN Score: 205. Comments: 69",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "summary": "HN Score: 63. Comments: 12",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
