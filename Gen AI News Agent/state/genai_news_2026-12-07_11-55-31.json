@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "01. GPT-5.4 from OpenAI: a frontier model for complex professional tasks, scoring 57.7% on SWE-Bench Pro, 82.7% on BrowseComp and 92.8% on GPQA Diamond.\n02. GPT-6 for free ChatGPT users: released together with a new Intelligent UI, which puts frontier capability into the hands of anyone with a browser.\n03. Gemini 4 Argon from Google: one of the newest frontier releases of late 2026, plus new Gemini capabilities for coding, reasoning and cybersecurity. [...] As of late 2026, the newest major releases include OpenAI\u2019s GPT-6, available to free ChatGPT users with a new Intelligent UI, and Google\u2019s Gemini 4 Argon. Open-weights options include a 1.6 trillion parameter model on Hugging Face and smaller local models like Qwen 3. The answer changes almost weekly.\n\n### Are AI agents ready for small businesses? [...] On the smaller end, social media posts celebrated Qwen 3 with a 27B parameter model that runs fully local and private, alongside open releases like Meta\u2019s Llama Maverick. For a European founder handling client data under GDPR, a capable model that never leaves your laptop is a very practical breakthrough. I care about this for CADChain, because engineering files are trade secrets and pasting them into a public chatbot is an IP leak waiting to happen.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "url": "http://arxiv.org/abs/2612.07984v1",
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "url": "http://arxiv.org/abs/2612.07980v1",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+      "url": "http://arxiv.org/abs/2612.04139v2",
+      "summary": "We present a single-cell perturbation-response model that is state of the art on every task we can test: unseen perturbations, cross-context transfer and zero-shot cell lines, genetic and chemical. It...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Manifold-Weighted Neural Networks",
+      "url": "http://arxiv.org/abs/2612.07950v1",
+      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Which Eviction Policy Should an LLM Cache Use? A Systematic Study Across Workloads, Capacities, and Encoders",
+      "url": "http://arxiv.org/abs/2608.20280v3",
+      "summary": "Semantic caches answer an incoming query with the response stored for a nearby embedding. We compare seven eviction policies for such caches under one protocol: FIFO, LRU, LFU, ARC, GDSF, a streaming ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "url": "http://arxiv.org/abs/2612.07943v1",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Denoising Predictive Coding: End-to-End Generative World Models",
+      "url": "http://arxiv.org/abs/2612.07941v1",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning solution operator of dynamical systems with diffusion maps kernel ridge regression",
+      "url": "http://arxiv.org/abs/2512.17203v3",
+      "summary": "In this work, we propose a simple kernel ridge regression (KRR) framework with a dynamic-aware validation strategy for long-term prediction of complex dynamical systems. By employing a data-driven ker...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling",
+      "url": "http://arxiv.org/abs/2605.22102v2",
+      "summary": "A common failure mode in long-horizon agentic test-time scaling is error propagation, where factual errors or invalid deductions introduced at intermediate steps persist in the agent's belief state an...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Monotonic Transformation Invariant Multi-task Learning",
+      "url": "http://arxiv.org/abs/2509.23948v3",
+      "summary": "Multi-task learning (MTL) seeks to perform multiple tasks with a shared model, but the relative magnitudes of each task's loss values and gradients implicitly determine how much training favors that t...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 102783",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 22534",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 11246009",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "summary": "HN Score: 173. Comments: 126",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "summary": "HN Score: 356. Comments: 355",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "summary": "HN Score: 49. Comments: 6",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "HN Score: 934. Comments: 324",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "summary": "HN Score: 467. Comments: 127",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "01. GPT-5.4 from OpenAI: a frontier model for complex professional tasks, scoring 57.7% on SWE-Bench Pro, 82.7% on BrowseComp and 92.8% on GPQA Diamond.\n02. GPT-6 for free ChatGPT users: released together with a new Intelligent UI, which puts frontier capability into the hands of anyone with a browser.\n03. Gemini 4 Argon from Google: one of the newest frontier releases of late 2026, plus new Gemini capabilities for coding, reasoning and cybersecurity. [...] As of late 2026, the newest major releases include OpenAI\u2019s GPT-6, available to free ChatGPT users with a new Intelligent UI, and Google\u2019s Gemini 4 Argon. Open-weights options include a 1.6 trillion parameter model on Hugging Face and smaller local models like Qwen 3. The answer changes almost weekly.\n\n### Are AI agents ready for small businesses? [...] On the smaller end, social media posts celebrated Qwen 3 with a 27B parameter model that runs fully local and private, alongside open releases like Meta\u2019s Llama Maverick. For a European founder handling client data under GDPR, a capable model that never leaves your laptop is a very practical breakthrough. I care about this for CADChain, because engineering files are trade secrets and pasting them into a public chatbot is an IP leak waiting to happen.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "url": "http://arxiv.org/abs/2612.07984v1",
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "url": "http://arxiv.org/abs/2612.07980v1",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+      "url": "http://arxiv.org/abs/2612.04139v2",
+      "summary": "We present a single-cell perturbation-response model that is state of the art on every task we can test: unseen perturbations, cross-context transfer and zero-shot cell lines, genetic and chemical. It...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Manifold-Weighted Neural Networks",
+      "url": "http://arxiv.org/abs/2612.07950v1",
+      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Which Eviction Policy Should an LLM Cache Use? A Systematic Study Across Workloads, Capacities, and Encoders",
+      "url": "http://arxiv.org/abs/2608.20280v3",
+      "summary": "Semantic caches answer an incoming query with the response stored for a nearby embedding. We compare seven eviction policies for such caches under one protocol: FIFO, LRU, LFU, ARC, GDSF, a streaming ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "url": "http://arxiv.org/abs/2612.07943v1",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Denoising Predictive Coding: End-to-End Generative World Models",
+      "url": "http://arxiv.org/abs/2612.07941v1",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning solution operator of dynamical systems with diffusion maps kernel ridge regression",
+      "url": "http://arxiv.org/abs/2512.17203v3",
+      "summary": "In this work, we propose a simple kernel ridge regression (KRR) framework with a dynamic-aware validation strategy for long-term prediction of complex dynamical systems. By employing a data-driven ker...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling",
+      "url": "http://arxiv.org/abs/2605.22102v2",
+      "summary": "A common failure mode in long-horizon agentic test-time scaling is error propagation, where factual errors or invalid deductions introduced at intermediate steps persist in the agent's belief state an...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Monotonic Transformation Invariant Multi-task Learning",
+      "url": "http://arxiv.org/abs/2509.23948v3",
+      "summary": "Multi-task learning (MTL) seeks to perform multiple tasks with a shared model, but the relative magnitudes of each task's loss values and gradients implicitly determine how much training favors that t...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 102783",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 22534",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 11246009",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "summary": "HN Score: 173. Comments: 126",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "summary": "HN Score: 356. Comments: 355",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "summary": "HN Score: 49. Comments: 6",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "HN Score: 934. Comments: 324",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "summary": "HN Score: 467. Comments: 127",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
