@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "01. GPT-5.4 from OpenAI: a frontier model for complex professional tasks, scoring 57.7% on SWE-Bench Pro, 82.7% on BrowseComp and 92.8% on GPQA Diamond.\n02. GPT-6 for free ChatGPT users: released together with a new Intelligent UI, which puts frontier capability into the hands of anyone with a browser.\n03. Gemini 4 Argon from Google: one of the newest frontier releases of late 2026, plus new Gemini capabilities for coding, reasoning and cybersecurity. [...] As of late 2026, the newest major releases include OpenAI\u2019s GPT-6, available to free ChatGPT users with a new Intelligent UI, and Google\u2019s Gemini 4 Argon. Open-weights options include a 1.6 trillion parameter model on Hugging Face and smaller local models like Qwen 3. The answer changes almost weekly.\n\n### Are AI agents ready for small businesses? [...] On the smaller end, social media posts celebrated Qwen 3 with a 27B parameter model that runs fully local and private, alongside open releases like Meta\u2019s Llama Maverick. For a European founder handling client data under GDPR, a capable model that never leaves your laptop is a very practical breakthrough. I care about this for CADChain, because engineering files are trade secrets and pasting them into a public chatbot is an IP leak waiting to happen.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. ",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "url": "http://arxiv.org/abs/2612.11716v1",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "http://arxiv.org/abs/2612.11717v1",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Action Decision Models for Computer Use",
+      "url": "http://arxiv.org/abs/2612.11711v1",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "http://arxiv.org/abs/2612.11710v1",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
+      "url": "http://arxiv.org/abs/2610.37647v2",
+      "summary": "Weight decay and explicit weight-norm constraints improve optimizer performance in language model pretraining, yet a unified understanding of why such control helps and how much is needed remains inco...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Data-Aware Inductive Miner (Extended Version)",
+      "url": "http://arxiv.org/abs/2612.11704v1",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators",
+      "url": "http://arxiv.org/abs/2605.08647v2",
+      "summary": "Multi-agent systems achieve state-of-the-art outcomes through peer collaboration. However, when an agent in the pipeline silently drops a constraint, the system's final output may look correct even th...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "url": "http://arxiv.org/abs/2612.11691v1",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "url": "http://arxiv.org/abs/2612.11688v1",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Continual Reinforcement Learning Is an Integration Problem",
+      "url": "http://arxiv.org/abs/2610.41809v2",
+      "summary": "This paper presents an opinionated set of ten desiderata intended to inform the design and evaluation of reinforcement-learning agents that learn continually over their lifetimes. We use these desider...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 155467",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 17046819",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 31798",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "summary": "HN Score: 11. Comments: 0",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "summary": "HN Score: 90. Comments: 16",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "summary": "HN Score: 437. Comments: 382",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "summary": "HN Score: 407. Comments: 368",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "summary": "HN Score: 68. Comments: 90",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "01. GPT-5.4 from OpenAI: a frontier model for complex professional tasks, scoring 57.7% on SWE-Bench Pro, 82.7% on BrowseComp and 92.8% on GPQA Diamond.\n02. GPT-6 for free ChatGPT users: released together with a new Intelligent UI, which puts frontier capability into the hands of anyone with a browser.\n03. Gemini 4 Argon from Google: one of the newest frontier releases of late 2026, plus new Gemini capabilities for coding, reasoning and cybersecurity. [...] As of late 2026, the newest major releases include OpenAI\u2019s GPT-6, available to free ChatGPT users with a new Intelligent UI, and Google\u2019s Gemini 4 Argon. Open-weights options include a 1.6 trillion parameter model on Hugging Face and smaller local models like Qwen 3. The answer changes almost weekly.\n\n### Are AI agents ready for small businesses? [...] On the smaller end, social media posts celebrated Qwen 3 with a 27B parameter model that runs fully local and private, alongside open releases like Meta\u2019s Llama Maverick. For a European founder handling client data under GDPR, a capable model that never leaves your laptop is a very practical breakthrough. I care about this for CADChain, because engineering files are trade secrets and pasting them into a public chatbot is an IP leak waiting to happen.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI News, Analysis, Latest Update in 2026",
+      "url": "https://www.edureka.co/blog/generative-ai-news",
+      "summary": "Meta Releases Grok-3: Meta has officially launched Grok-3, the latest iteration of its AI model, designed to enhance reasoning, efficiency, and contextual understanding. Built on Llama-based architecture, Grok-3 offers improved performance in text generation, coding, and problem-solving while maintaining Meta\u2019s focus on open-source AI development. Reports suggest that Grok-3 surpasses its predecessor in accuracy and response depth, benefiting from a larger training dataset and advanced [...] December 2024\n\nOpenAI Releases o1 Model: OpenAI has officially launched the o1 model, which emphasizes enhanced reasoning abilities and deliberate analysis before responding. This shift marks a significant improvement in complex problem-solving, allowing AI systems to think critically and generate more accurate, context-aware responses.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] A Week of Monster Generative AI Releases",
+      "url": "https://thesequence.substack.com/p/a-week-of-monster-generative-ai-releases",
+      "summary": "- Anthropic announced\n  \n  a monster $4 billion strategic investment from Amazon.\n- Meta introduced\n  \n  new generative AI capabilities including Meta AI, a new conversational assistant across different apps and devices.\n- Character.AI\n  \n  is rumored to be raising a new round that will value the company around $5 billion.\n- AI testing platform Kolena\n  \n  raised $15 million in a series A.\n- You.com\n  \n  released YouAgent, an AI assistant which can generate and execute code. [...] 3. Cohere Chat + RAG: Cohere unveiled its implementation of retrieval-augmented generation (RAG) capabilities with a very clean conversational interface. This release is relevant because it signals a demarcation from the path followed by OpenAI and Anthropic by focusing on an enterprise audience.\n4. Claude on Bedrock: Anthropic announced the availability of its Claude model to Amazon Bedrock customers. This release represents the first major alternative to Azure OpenAI Service. [...] #### GPT-4V\n\nOpenAI published a paper detailing the technical details behind GPT-4(Vision), which extends GPT-4 with the ability to process image inputs. The paper puts special emphasis on the safety capabilities of this new release \u2014&gt; Read more.\n\n#### Auditing LLMs with LLMs\n\nCarnegie Mellon University published an interesting paper about performing LLM audits with, well, LLMs. The paper proposes a tool called AdaTest that can create and run tests on LLMs \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. ",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "url": "http://arxiv.org/abs/2612.11716v1",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "http://arxiv.org/abs/2612.11717v1",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Action Decision Models for Computer Use",
+      "url": "http://arxiv.org/abs/2612.11711v1",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "http://arxiv.org/abs/2612.11710v1",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
+      "url": "http://arxiv.org/abs/2610.37647v2",
+      "summary": "Weight decay and explicit weight-norm constraints improve optimizer performance in language model pretraining, yet a unified understanding of why such control helps and how much is needed remains inco...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Data-Aware Inductive Miner (Extended Version)",
+      "url": "http://arxiv.org/abs/2612.11704v1",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators",
+      "url": "http://arxiv.org/abs/2605.08647v2",
+      "summary": "Multi-agent systems achieve state-of-the-art outcomes through peer collaboration. However, when an agent in the pipeline silently drops a constraint, the system's final output may look correct even th...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "url": "http://arxiv.org/abs/2612.11691v1",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "url": "http://arxiv.org/abs/2612.11688v1",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Continual Reinforcement Learning Is an Integration Problem",
+      "url": "http://arxiv.org/abs/2610.41809v2",
+      "summary": "This paper presents an opinionated set of ten desiderata intended to inform the design and evaluation of reinforcement-learning agents that learn continually over their lifetimes. We use these desider...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 155467",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 17046819",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 31798",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "summary": "HN Score: 11. Comments: 0",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "summary": "HN Score: 90. Comments: 16",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "summary": "HN Score: 437. Comments: 382",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "summary": "HN Score: 407. Comments: 368",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "summary": "HN Score: 68. Comments: 90",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
