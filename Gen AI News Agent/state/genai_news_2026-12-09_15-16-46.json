@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 9. DeepSeek\u2019s R1-0528 Levels Up, Claims Parity with Western Flagships\nChina\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability.\n\n## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google has launched its own breed of cute little AI helpers. ",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Twin: Playing an Unknown Game with a Test-Time Digital Twin",
+      "url": "http://arxiv.org/abs/2608.14490v2",
+      "summary": "We present a Test-time World-model Inference (Twin) system, in which a frontier coding agent writes an executable world model for completing continual learning tasks, such as ARC-AGI-3 games. Traditio...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
+      "url": "http://arxiv.org/abs/2609.08345v2",
+      "summary": "Multi-view images enable 2D Vision-Language Models (VLMs) to reason about 3D scenes, but they also produce many redundant visual tokens, increasing inference cost. Moreover, retaining all tokens is no...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "http://arxiv.org/abs/2612.13684v1",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "url": "http://arxiv.org/abs/2612.13678v1",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "http://arxiv.org/abs/2612.13675v1",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "http://arxiv.org/abs/2612.13673v1",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Abra: Scaling Diffusion Image Training",
+      "url": "http://arxiv.org/abs/2608.17286v2",
+      "summary": "Compute-optimal scaling laws guide the training of frontier language models yet remain largely unexplored for visual generation. We present a systematic scaling law study for text-to-image diffusion m...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] GENERator: A Long-Context Generative Genomic Foundation Model",
+      "url": "http://arxiv.org/abs/2502.07272v6",
+      "summary": "Genomic foundation models hold promise for prediction and sequence design, yet key assumptions underlying their development remain insufficiently tested. We introduce GENERator, an autoregressive geno...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "url": "http://arxiv.org/abs/2612.13667v1",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Why Does Deep Learning Generalize? Coherent Fitting",
+      "url": "http://arxiv.org/abs/2612.13660v1",
+      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pro...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 185717",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 19657794",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 35188",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "summary": "HN Score: 37. Comments: 26",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "HN Score: 980. Comments: 630",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "HN Score: 424. Comments: 172",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "HN Score: 541. Comments: 183",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "summary": "HN Score: 317. Comments: 761",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 9. DeepSeek\u2019s R1-0528 Levels Up, Claims Parity with Western Flagships\nChina\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability.\n\n## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google has launched its own breed of cute little AI helpers. ",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Twin: Playing an Unknown Game with a Test-Time Digital Twin",
+      "url": "http://arxiv.org/abs/2608.14490v2",
+      "summary": "We present a Test-time World-model Inference (Twin) system, in which a frontier coding agent writes an executable world model for completing continual learning tasks, such as ARC-AGI-3 games. Traditio...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs",
+      "url": "http://arxiv.org/abs/2609.08345v2",
+      "summary": "Multi-view images enable 2D Vision-Language Models (VLMs) to reason about 3D scenes, but they also produce many redundant visual tokens, increasing inference cost. Moreover, retaining all tokens is no...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "http://arxiv.org/abs/2612.13684v1",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "url": "http://arxiv.org/abs/2612.13678v1",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "http://arxiv.org/abs/2612.13675v1",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "http://arxiv.org/abs/2612.13673v1",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Abra: Scaling Diffusion Image Training",
+      "url": "http://arxiv.org/abs/2608.17286v2",
+      "summary": "Compute-optimal scaling laws guide the training of frontier language models yet remain largely unexplored for visual generation. We present a systematic scaling law study for text-to-image diffusion m...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] GENERator: A Long-Context Generative Genomic Foundation Model",
+      "url": "http://arxiv.org/abs/2502.07272v6",
+      "summary": "Genomic foundation models hold promise for prediction and sequence design, yet key assumptions underlying their development remain insufficiently tested. We introduce GENERator, an autoregressive geno...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "url": "http://arxiv.org/abs/2612.13667v1",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Why Does Deep Learning Generalize? Coherent Fitting",
+      "url": "http://arxiv.org/abs/2612.13660v1",
+      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pro...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 185717",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 19657794",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, ergo, text-generation, conversational, moe. Downloads: 35188",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "summary": "HN Score: 37. Comments: 26",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "HN Score: 980. Comments: 630",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "HN Score: 424. Comments: 172",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "HN Score: 541. Comments: 183",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "summary": "HN Score: 317. Comments: 761",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
