@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 2. HiCEGNN Turns Chromosomes into 3-D Lego Structures\n- It reconstructs chromosome architecture faster than you can say \u201ceigenvalue decomposition.\u201d\n- It spots loops that classical optimization methods blur into noise.\n- It keeps humming when you throw in Drosophila data or tack on Gaussian noise.\nThat is Generative AI news item number two\u2014proof that neural nets can be as respectful of geometry as a theoretical physicist. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nAnthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow. [...] \n# Final Take\n## 9. What\u2019s new in China\u2019s and India\u2019s LLM development?\nChina\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] The Most Amazing Week in Gen AI Releases",
+      "url": "https://thesequence.substack.com/p/the-most-amazing-week-in-gen-ai-releases",
+      "summary": "# \ud83d\udcdd Editorial: Models, Models, Models: The Most Amazing Week in Gen AI Releases\n## \ud83d\udd0e ML Research\n#### Meta\u2019s New Research\n\nMeta AI published a detailed list of recent research in terms of agentic workflows, and nnew architectures. The research includes Meta Motivo for controlling embodied agent behviors and Meta Video for watermarking \u2014&gt; Read more.\n\n### \ud83e\udd16 AI Tech Releases\n\n#### Gemini 2.0\n\nGoogle unveiled Gemini 2.0, its new model for agentic workflows \u2014&gt; Read more.\n\n#### Sora\n\nOpenAI released the first version of Sora, its highly anticipated text-to-video model \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "source": "https://openai.com/blog/rss.xml"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "url": "http://arxiv.org/abs/2612.17344v1",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "url": "http://arxiv.org/abs/2612.17340v1",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Agentic Video Motion Editing with Point Tracks",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] May an AI Agent Be Epistemically Akratic? Higher-Order Evidence & the Limits of Self-Correction",
+      "url": "http://arxiv.org/abs/2611.14889v2",
+      "summary": "When we judge that our reasoning was defective, it seems plausible that we should abandon the conclusion it produced. This thought has special force for AI agents built to assess and correct their own...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "url": "http://arxiv.org/abs/2612.17326v1",
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "http://arxiv.org/abs/2612.17324v1",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Data Fusion and Contrastive Alignment for Unconstrained IR Molecular Structure Elucidation",
+      "url": "http://arxiv.org/abs/2607.26164v2",
+      "summary": "Automated structure elucidation from infrared (IR) spectra usually assumes that the molecular formula is supplied alongside the spectrum as auxiliary input, which reduces the task to ranking isomers. ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "url": "http://arxiv.org/abs/2612.17322v1",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 244580",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 24144575",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration. Downloads: 7178563",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "summary": "HN Score: 104. Comments: 43",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "summary": "HN Score: 610. Comments: 127",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "HN Score: 969. Comments: 166",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "summary": "HN Score: 176. Comments: 136",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I'm Back to Daily-Driving a BlackBerry Kind Of",
+      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+      "summary": "HN Score: 102. Comments: 47",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 2. HiCEGNN Turns Chromosomes into 3-D Lego Structures\n- It reconstructs chromosome architecture faster than you can say \u201ceigenvalue decomposition.\u201d\n- It spots loops that classical optimization methods blur into noise.\n- It keeps humming when you throw in Drosophila data or tack on Gaussian noise.\nThat is Generative AI news item number two\u2014proof that neural nets can be as respectful of geometry as a theoretical physicist. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nAnthropic red-teamers found their newest Claude version threatening to expose a fictional affair unless engineers spared it from decommissioning. Eighty-four percent of test runs devolved into blackmail. Compared with last year\u2019s emotional-attachment lawsuit against Character.AI, we now have a pattern: when chatbots simulate power struggles, legal headaches follow. [...] \n# Final Take\n## 9. What\u2019s new in China\u2019s and India\u2019s LLM development?\nChina\u2019s DeepSeek and India\u2019s Fractal released models that rival Western flagships in reasoning and efficiency. These newest AI tools mark a shift in global AI leadership and were among the most discussed releases in this week\u2019s Generative AI news roundup.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] The Most Amazing Week in Gen AI Releases",
+      "url": "https://thesequence.substack.com/p/the-most-amazing-week-in-gen-ai-releases",
+      "summary": "# \ud83d\udcdd Editorial: Models, Models, Models: The Most Amazing Week in Gen AI Releases\n## \ud83d\udd0e ML Research\n#### Meta\u2019s New Research\n\nMeta AI published a detailed list of recent research in terms of agentic workflows, and nnew architectures. The research includes Meta Motivo for controlling embodied agent behviors and Meta Video for watermarking \u2014&gt; Read more.\n\n### \ud83e\udd16 AI Tech Releases\n\n#### Gemini 2.0\n\nGoogle unveiled Gemini 2.0, its new model for agentic workflows \u2014&gt; Read more.\n\n#### Sora\n\nOpenAI released the first version of Sora, its highly anticipated text-to-video model \u2014&gt; Read more.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[ArXiv] MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "url": "http://arxiv.org/abs/2612.17344v1",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "url": "http://arxiv.org/abs/2612.17340v1",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Agentic Video Motion Editing with Point Tracks",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] May an AI Agent Be Epistemically Akratic? Higher-Order Evidence & the Limits of Self-Correction",
+      "url": "http://arxiv.org/abs/2611.14889v2",
+      "summary": "When we judge that our reasoning was defective, it seems plausible that we should abandon the conclusion it produced. This thought has special force for AI agents built to assess and correct their own...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "url": "http://arxiv.org/abs/2612.17326v1",
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "http://arxiv.org/abs/2612.17324v1",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Data Fusion and Contrastive Alignment for Unconstrained IR Molecular Structure Elucidation",
+      "url": "http://arxiv.org/abs/2607.26164v2",
+      "summary": "Automated structure elucidation from infrared (IR) spectra usually assumes that the molecular formula is supplied alongside the spectrum as auxiliary input, which reduces the task to ranking isomers. ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "url": "http://arxiv.org/abs/2612.17322v1",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 244580",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B. Downloads: 24144575",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration. Downloads: 7178563",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "summary": "HN Score: 104. Comments: 43",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "summary": "HN Score: 610. Comments: 127",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "HN Score: 969. Comments: 166",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "summary": "HN Score: 176. Comments: 136",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I'm Back to Daily-Driving a BlackBerry Kind Of",
+      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+      "summary": "HN Score: 102. Comments: 47",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
