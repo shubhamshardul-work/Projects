@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 9. DeepSeek\u2019s R1-0528 Levels Up, Claims Parity with Western Flagships\nChina\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability.\n\n## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News 2026 | Just AI News",
+      "url": "https://justainews.com/tag/generative-ai/page/4",
+      "summary": "March 17, 2026\n\nOpenAI Released ChatGPT 5.4: What changed for users\n\nMarch 9, 2026\n\nFLORA Raises $42M Series A Led by Redpoint Ventures\n\nJanuary 29, 2026\n\nLatent Labs Launches Latent-X2 AI Drug Design Model\n\nDecember 16, 2025\n\nGracia AI Raises $1.7M for 4D Video Production\n\nDecember 15, 2025\n\nFigma Adds Three New AI Tools for Image Editing\n\nDecember 10, 2025\n\nAI Shopping Startup Onton Closes $7.5M Seed Round\n\nNovember 26, 2025\n\nAI Identity Security Startup Opti Secures $20M Seed Round",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "source": "https://openai.com/blog/rss.xml"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "url": "http://arxiv.org/abs/2612.25148v1",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "url": "http://arxiv.org/abs/2612.25144v1",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "url": "http://arxiv.org/abs/2612.25141v1",
+      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "url": "http://arxiv.org/abs/2612.25139v1",
+      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] The Case for Machine Cognition",
+      "url": "http://arxiv.org/abs/2612.25135v1",
+      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Pointwise Complexity for Gaussian Fields: Upper Envelopes, Algorithmic Lower Bounds, and Separation",
+      "url": "http://arxiv.org/abs/2606.07931v3",
+      "summary": "We prove a variance-aware pointwise majorizing-measure theorem for centered Gaussian processes. Classical generic chaining characterizes the scalar quantity $\\mathbb E\\sup_{x\\in T}X_x$; the theorem he...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "url": "http://arxiv.org/abs/2612.25133v1",
+      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "url": "http://arxiv.org/abs/2612.25128v1",
+      "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "http://arxiv.org/abs/2612.25122v1",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+      "url": "http://arxiv.org/abs/2612.25112v1",
+      "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 44508",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 355962",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "summary": "Trending HF Model. Tags: diffusers, safetensors, image-to-image, image-editing, text-to-image, image-generation. Downloads: 8624",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] 10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "summary": "HN Score: 375. Comments: 213",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "HN Score: 306. Comments: 205",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "summary": "HN Score: 160. Comments: 79",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "summary": "HN Score: 314. Comments: 345",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "summary": "HN Score: 463. Comments: 168",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 9. DeepSeek\u2019s R1-0528 Levels Up, Claims Parity with Western Flagships\nChina\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability.\n\n## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News 2026 | Just AI News",
+      "url": "https://justainews.com/tag/generative-ai/page/4",
+      "summary": "March 17, 2026\n\nOpenAI Released ChatGPT 5.4: What changed for users\n\nMarch 9, 2026\n\nFLORA Raises $42M Series A Led by Redpoint Ventures\n\nJanuary 29, 2026\n\nLatent Labs Launches Latent-X2 AI Drug Design Model\n\nDecember 16, 2025\n\nGracia AI Raises $1.7M for 4D Video Production\n\nDecember 15, 2025\n\nFigma Adds Three New AI Tools for Image Editing\n\nDecember 10, 2025\n\nAI Shopping Startup Onton Closes $7.5M Seed Round\n\nNovember 26, 2025\n\nAI Identity Security Startup Opti Secures $20M Seed Round",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[ArXiv] ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "url": "http://arxiv.org/abs/2612.25148v1",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "url": "http://arxiv.org/abs/2612.25144v1",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "url": "http://arxiv.org/abs/2612.25141v1",
+      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "url": "http://arxiv.org/abs/2612.25139v1",
+      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] The Case for Machine Cognition",
+      "url": "http://arxiv.org/abs/2612.25135v1",
+      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Pointwise Complexity for Gaussian Fields: Upper Envelopes, Algorithmic Lower Bounds, and Separation",
+      "url": "http://arxiv.org/abs/2606.07931v3",
+      "summary": "We prove a variance-aware pointwise majorizing-measure theorem for centered Gaussian processes. Classical generic chaining characterizes the scalar quantity $\\mathbb E\\sup_{x\\in T}X_x$; the theorem he...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "url": "http://arxiv.org/abs/2612.25133v1",
+      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "url": "http://arxiv.org/abs/2612.25128v1",
+      "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "http://arxiv.org/abs/2612.25122v1",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+      "url": "http://arxiv.org/abs/2612.25112v1",
+      "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 44508",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 355962",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "summary": "Trending HF Model. Tags: diffusers, safetensors, image-to-image, image-editing, text-to-image, image-generation. Downloads: 8624",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] 10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "summary": "HN Score: 375. Comments: 213",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "HN Score: 306. Comments: 205",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "summary": "HN Score: 160. Comments: 79",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "summary": "HN Score: 314. Comments: 345",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "summary": "HN Score: 463. Comments: 168",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
