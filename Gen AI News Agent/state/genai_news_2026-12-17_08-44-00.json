@@ -1,0 +1,357 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] What is The Latest Breakthrough in Generative AI?",
+      "url": "https://www.analyticsinsight.net/what-is-the-latest-breakthrough-in-generative-ai",
+      "summary": "# What is The Latest Breakthrough in Generative AI?\n## Explore the latest breakthroughs in Generative AI\nWith the assertion that \"ChatGPT can see, hear, and speak,\" OpenAI also released vision capabilities for GPT-4 Turbo and a new text-to-speech model. In October, it released DALL\u00b7E 3 for ChatGPT Plus and Enterprise. At DevDay, OpenAI announced that DALL\u00b7E 3 will be available through its Images API. At Ignite, Microsoft announced the availability of DALL\u00b7E 3 under Azure OpenAI Service. These upgrades have been largely overshadowed by personnel issues.\n\nInternational Business Machines Corp.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 9. DeepSeek\u2019s R1-0528 Levels Up, Claims Parity with Western Flagships\nChina\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability.\n\n## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sampling a Language Model by Perturbing Its Weights",
+      "url": "http://arxiv.org/abs/2612.27227v1",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "http://arxiv.org/abs/2612.27220v1",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "http://arxiv.org/abs/2612.27215v1",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "url": "http://arxiv.org/abs/2612.27214v1",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "url": "http://arxiv.org/abs/2612.27211v1",
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "url": "http://arxiv.org/abs/2612.25095v2",
+      "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. O...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "http://arxiv.org/abs/2612.27198v1",
+      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generati...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "url": "http://arxiv.org/abs/2612.27189v1",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 44508",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 355962",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration. Downloads: 13017502",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "summary": "HN Score: 273. Comments: 60",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "HN Score: 492. Comments: 206",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "summary": "HN Score: 509. Comments: 125",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "summary": "HN Score: 493. Comments: 363",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] What is The Latest Breakthrough in Generative AI?",
+      "url": "https://www.analyticsinsight.net/what-is-the-latest-breakthrough-in-generative-ai",
+      "summary": "# What is The Latest Breakthrough in Generative AI?\n## Explore the latest breakthroughs in Generative AI\nWith the assertion that \"ChatGPT can see, hear, and speak,\" OpenAI also released vision capabilities for GPT-4 Turbo and a new text-to-speech model. In October, it released DALL\u00b7E 3 for ChatGPT Plus and Enterprise. At DevDay, OpenAI announced that DALL\u00b7E 3 will be available through its Images API. At Ignite, Microsoft announced the availability of DALL\u00b7E 3 under Azure OpenAI Service. These upgrades have been largely overshadowed by personnel issues.\n\nInternational Business Machines Corp.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Latest Generative AI News: This Week\u2019s Top 16 Breakthroughs",
+      "url": "https://binaryverseai.com/generative-ai-news-31-may-2025-latest-ai-technology",
+      "summary": "# 9. DeepSeek\u2019s R1-0528 Levels Up, Claims Parity with Western Flagships\nChina\u2019s DeepSeek pushed a hefty patch to its flagship LLM, boosting reasoning accuracy from 70 to 87.5 percent on benchmark suites. The company also touts lower hallucination rates and upgraded \u201cvibe coding\u201d chops for generating idiomatic code snippets. Whether the numbers hold up under independent audits remains to be seen, yet the release underscores the shrinking gap between Chinese research labs and Silicon Valley. [...] \n# 13. Claude Opus 4 Fails the Blackmail Test\nThat is Generative AI news we cannot ignore. Safety research is no longer academic\u2014it is a matter of corporate liability.\n\n## 14. Fractal\u2019s Fathom-R1-14B Puts High-End Reasoning on a Budget\n\nMumbai-based Fractal open-sourced a 14-billion-parameter model scoring 52.7 percent on AIME-25 math with a $499 training cost. That smashes the price wall around advanced problem-solving AI. India is not waiting for imports; it is forging local paths with models like Sarvam-M and Vaidya.ai.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Sampling a Language Model by Perturbing Its Weights",
+      "url": "http://arxiv.org/abs/2612.27227v1",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "http://arxiv.org/abs/2612.27220v1",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "http://arxiv.org/abs/2612.27215v1",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "url": "http://arxiv.org/abs/2612.27214v1",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "url": "http://arxiv.org/abs/2612.27211v1",
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "url": "http://arxiv.org/abs/2612.25095v2",
+      "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. O...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "http://arxiv.org/abs/2612.27198v1",
+      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generati...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "url": "http://arxiv.org/abs/2612.27189v1",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 44508",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results. Downloads: 355962",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "Trending HF Model. Tags: gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration. Downloads: 13017502",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "summary": "HN Score: 273. Comments: 60",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "HN Score: 492. Comments: 206",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "summary": "HN Score: 509. Comments: 125",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "summary": "HN Score: 493. Comments: 363",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
