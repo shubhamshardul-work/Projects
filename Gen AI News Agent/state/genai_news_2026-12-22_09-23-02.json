@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] 10 Latest Breakthroughs in Generative AI - Fusion Chat",
+      "url": "https://fusionchat.ai/news/10-latest-breakthroughs-in-generative-ai",
+      "summary": "# 10 Latest Breakthroughs in Generative AI\n## Transformative Developments from OpenAI, DeepMind, Meta ...\n### OpenAI\nOpenAI o3 Model\n\n### Google DeepMind\n\nGoogle DeepMind has expanded its AI arsenal with three distinct Gemini 2.0 variants - Flash, Pro, and Flash-Lite. The standout Pro version features a 2-million token context window and enhanced coding capabilities, while Flash-Lite offers improved performance at 1.5 Flash costs.\n\nThe release brings multimodal capabilities across all models with text output, marking Google's strategic push in the competitive AI landscape. Read more [...] \n### MIT and Partner Institutions\nResearchers from MIT and partner institutions have unveiled Satori, a groundbreaking 7B parameter AI model that can improve its reasoning abilities without extensive human supervision. The model introduces a novel Chain-of-Action-Thought (COAT) approach that enables it to reflect on and explore alternative solutions during problem-solving.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source": "https://openai.com/blog/rss.xml"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "http://arxiv.org/abs/2612.35528v1",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "http://arxiv.org/abs/2612.35527v1",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.22959v2",
+      "summary": "Robot-use agents (RUAs) have rapidly gained traction in robot manipulation. An RUA is an LLM agent that perceives the scene through tools and controls the arm with analytic primitives, often with a fr...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "http://arxiv.org/abs/2612.35519v1",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Signals and Limits of Black-Box Text Watermark Detection",
+      "url": "http://arxiv.org/abs/2612.35509v1",
+      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents",
+      "url": "http://arxiv.org/abs/2612.17597v3",
+      "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring inste...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "url": "http://arxiv.org/abs/2612.35501v1",
+      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distribu...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Can Large Language Models Develop Gambling Addiction?",
+      "url": "http://arxiv.org/abs/2509.22818v4",
+      "summary": "When do LLMs behave irrationally? This study identifies the conditions under which large language models drift into the choice patterns that clinical research labels pathological gambling. \"Addiction-...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Regularized Score Centering",
+      "url": "http://arxiv.org/abs/2611.21791v2",
+      "summary": "Asynchronous reinforcement learning increases training throughput, but stale policies and numerical mismatch between training and inference can destabilize learning. Omitting token-level importance sa...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AMBI: Anytime Model-Based $\u03c0$-Improvement",
+      "url": "http://arxiv.org/abs/2611.37844v2",
+      "summary": "Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, an online planner uses the model to specialize a learn...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "Trending HF Model. Tags: vLLM, conversational, image-text-to-text, en, fr, de. Downloads: 24547",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 134345",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181. Downloads: 24309",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "HN Score: 490. Comments: 138",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary": "HN Score: 625. Comments: 254",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "summary": "HN Score: 220. Comments: 115",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "summary": "HN Score: 194. Comments: 21",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "summary": "HN Score: 423. Comments: 69",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] 10 Latest Breakthroughs in Generative AI - Fusion Chat",
+      "url": "https://fusionchat.ai/news/10-latest-breakthroughs-in-generative-ai",
+      "summary": "# 10 Latest Breakthroughs in Generative AI\n## Transformative Developments from OpenAI, DeepMind, Meta ...\n### OpenAI\nOpenAI o3 Model\n\n### Google DeepMind\n\nGoogle DeepMind has expanded its AI arsenal with three distinct Gemini 2.0 variants - Flash, Pro, and Flash-Lite. The standout Pro version features a 2-million token context window and enhanced coding capabilities, while Flash-Lite offers improved performance at 1.5 Flash costs.\n\nThe release brings multimodal capabilities across all models with text output, marking Google's strategic push in the competitive AI landscape. Read more [...] \n### MIT and Partner Institutions\nResearchers from MIT and partner institutions have unveiled Satori, a groundbreaking 7B parameter AI model that can improve its reasoning abilities without extensive human supervision. The model introduces a novel Chain-of-Action-Thought (COAT) approach that enables it to reflect on and explore alternative solutions during problem-solving.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[ArXiv] Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "http://arxiv.org/abs/2612.35528v1",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "http://arxiv.org/abs/2612.35527v1",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.22959v2",
+      "summary": "Robot-use agents (RUAs) have rapidly gained traction in robot manipulation. An RUA is an LLM agent that perceives the scene through tools and controls the arm with analytic primitives, often with a fr...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "http://arxiv.org/abs/2612.35519v1",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Signals and Limits of Black-Box Text Watermark Detection",
+      "url": "http://arxiv.org/abs/2612.35509v1",
+      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents",
+      "url": "http://arxiv.org/abs/2612.17597v3",
+      "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring inste...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "url": "http://arxiv.org/abs/2612.35501v1",
+      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distribu...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Can Large Language Models Develop Gambling Addiction?",
+      "url": "http://arxiv.org/abs/2509.22818v4",
+      "summary": "When do LLMs behave irrationally? This study identifies the conditions under which large language models drift into the choice patterns that clinical research labels pathological gambling. \"Addiction-...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Regularized Score Centering",
+      "url": "http://arxiv.org/abs/2611.21791v2",
+      "summary": "Asynchronous reinforcement learning increases training throughput, but stale policies and numerical mismatch between training and inference can destabilize learning. Omitting token-level importance sa...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] AMBI: Anytime Model-Based $\u03c0$-Improvement",
+      "url": "http://arxiv.org/abs/2611.37844v2",
+      "summary": "Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, an online planner uses the model to specialize a learn...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "Trending HF Model. Tags: vLLM, conversational, image-text-to-text, en, fr, de. Downloads: 24547",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 134345",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181. Downloads: 24309",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "HN Score: 490. Comments: 138",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary": "HN Score: 625. Comments: 254",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "summary": "HN Score: 220. Comments: 115",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "summary": "HN Score: 194. Comments: 21",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "summary": "HN Score: 423. Comments: 69",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
