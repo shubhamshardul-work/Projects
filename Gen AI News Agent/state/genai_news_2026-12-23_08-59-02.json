@@ -1,0 +1,357 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] 10 Latest Breakthroughs in Generative AI - Fusion Chat",
+      "url": "https://fusionchat.ai/news/10-latest-breakthroughs-in-generative-ai",
+      "summary": "# 10 Latest Breakthroughs in Generative AI\n## Transformative Developments from OpenAI, DeepMind, Meta ...\n### OpenAI\nOpenAI o3 Model\n\n### Google DeepMind\n\nGoogle DeepMind has expanded its AI arsenal with three distinct Gemini 2.0 variants - Flash, Pro, and Flash-Lite. The standout Pro version features a 2-million token context window and enhanced coding capabilities, while Flash-Lite offers improved performance at 1.5 Flash costs.\n\nThe release brings multimodal capabilities across all models with text output, marking Google's strategic push in the competitive AI landscape. Read more [...] \n### MIT and Partner Institutions\nResearchers from MIT and partner institutions have unveiled Satori, a groundbreaking 7B parameter AI model that can improve its reasoning abilities without extensive human supervision. The model introduces a novel Chain-of-Action-Thought (COAT) approach that enables it to reflect on and explore alternative solutions during problem-solving.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] An update on OpenAI\u2019s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Agentic Backdoors via Pretraining Poisoning",
+      "url": "http://arxiv.org/abs/2610.37741v2",
+      "summary": "Large language models are pretrained on vast, uncurated corpora scraped from the public web. This creates a security risk from attackers who plant poisoned content in the pretraining data. We show for...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "http://arxiv.org/abs/2612.37744v1",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "url": "http://arxiv.org/abs/2612.37735v1",
+      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupati...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] 4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering and Novel Motion Synthesis",
+      "url": "http://arxiv.org/abs/2611.08342v2",
+      "summary": "Millimeter-wave radar resolves the micrometer displacements of a moving body as micro-Doppler, enabling gait, gesture, activity, pose and vital-sign sensing. Each task needs a downstream model trained...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Conformal prediction and scenario optimization bridge: Discarded constraints and modular risk allocation",
+      "url": "http://arxiv.org/abs/2603.19396v2",
+      "summary": "Scenario optimization and conformal prediction share a common goal, that is, turning finite samples into safety margins. Yet, different terminology often obscures the connection between their respecti...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "http://arxiv.org/abs/2612.37731v1",
+      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp thr...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Prism Transformer: Progressive Head Schedules for Hierarchical Attention Processing",
+      "url": "http://arxiv.org/abs/2606.27449v2",
+      "summary": "Multi-head attention conventionally partitions the hidden dimension equally across all heads at every layer, enforcing an identical representational subspace dimension (dh = dmodel/h) throughout the m...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "url": "http://arxiv.org/abs/2612.37726v1",
+      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alre...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] TokenCast: Forecasting Token Consumption During LLM Agent Execution",
+      "url": "http://arxiv.org/abs/2609.35760v3",
+      "summary": "When a large language model (LLM) agent executes the same task, token consumption can vary by over an order of magnitude across runs. The agent chooses its next steps based on tool feedback and interm...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "url": "http://arxiv.org/abs/2612.37718v1",
+      "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribut...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "Trending HF Model. Tags: vLLM, conversational, image-text-to-text, en, fr, de. Downloads: 29753",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181. Downloads: 36579",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 152991",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "summary": "HN Score: 110. Comments: 77",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "HN Score: 484. Comments: 53",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "summary": "HN Score: 30. Comments: 4",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "HN Score: 1482. Comments: 304",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] 10 Latest Breakthroughs in Generative AI - Fusion Chat",
+      "url": "https://fusionchat.ai/news/10-latest-breakthroughs-in-generative-ai",
+      "summary": "# 10 Latest Breakthroughs in Generative AI\n## Transformative Developments from OpenAI, DeepMind, Meta ...\n### OpenAI\nOpenAI o3 Model\n\n### Google DeepMind\n\nGoogle DeepMind has expanded its AI arsenal with three distinct Gemini 2.0 variants - Flash, Pro, and Flash-Lite. The standout Pro version features a 2-million token context window and enhanced coding capabilities, while Flash-Lite offers improved performance at 1.5 Flash costs.\n\nThe release brings multimodal capabilities across all models with text output, marking Google's strategic push in the competitive AI landscape. Read more [...] \n### MIT and Partner Institutions\nResearchers from MIT and partner institutions have unveiled Satori, a groundbreaking 7B parameter AI model that can improve its reasoning abilities without extensive human supervision. The model introduces a novel Chain-of-Action-Thought (COAT) approach that enables it to reflect on and explore alternative solutions during problem-solving.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] An update on OpenAI\u2019s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "source": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "title": "[RSS] Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Agentic Backdoors via Pretraining Poisoning",
+      "url": "http://arxiv.org/abs/2610.37741v2",
+      "summary": "Large language models are pretrained on vast, uncurated corpora scraped from the public web. This creates a security risk from attackers who plant poisoned content in the pretraining data. We show for...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "http://arxiv.org/abs/2612.37744v1",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "url": "http://arxiv.org/abs/2612.37735v1",
+      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupati...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] 4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering and Novel Motion Synthesis",
+      "url": "http://arxiv.org/abs/2611.08342v2",
+      "summary": "Millimeter-wave radar resolves the micrometer displacements of a moving body as micro-Doppler, enabling gait, gesture, activity, pose and vital-sign sensing. Each task needs a downstream model trained...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Conformal prediction and scenario optimization bridge: Discarded constraints and modular risk allocation",
+      "url": "http://arxiv.org/abs/2603.19396v2",
+      "summary": "Scenario optimization and conformal prediction share a common goal, that is, turning finite samples into safety margins. Yet, different terminology often obscures the connection between their respecti...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "http://arxiv.org/abs/2612.37731v1",
+      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp thr...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Prism Transformer: Progressive Head Schedules for Hierarchical Attention Processing",
+      "url": "http://arxiv.org/abs/2606.27449v2",
+      "summary": "Multi-head attention conventionally partitions the hidden dimension equally across all heads at every layer, enforcing an identical representational subspace dimension (dh = dmodel/h) throughout the m...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "url": "http://arxiv.org/abs/2612.37726v1",
+      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alre...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] TokenCast: Forecasting Token Consumption During LLM Agent Execution",
+      "url": "http://arxiv.org/abs/2609.35760v3",
+      "summary": "When a large language model (LLM) agent executes the same task, token consumption can vary by over an order of magnitude across runs. The agent chooses its next steps based on tool feedback and interm...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "url": "http://arxiv.org/abs/2612.37718v1",
+      "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribut...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "Trending HF Model. Tags: vLLM, conversational, image-text-to-text, en, fr, de. Downloads: 29753",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181. Downloads: 36579",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational. Downloads: 152991",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "summary": "HN Score: 110. Comments: 77",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "HN Score: 484. Comments: 53",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "summary": "HN Score: 30. Comments: 4",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "HN Score: 1482. Comments: 304",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
