@@ -1,0 +1,345 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Medium",
+      "url": "https://kasata.medium.com/the-complete-guide-to-generative-ai-in-2026-latest-breakthroughs-industry-disruptions-and-what-c81248306587",
+      "summary": "# The Complete Guide to Generative AI in 2026: Latest Breakthroughs, Industry Disruptions, and What Comes Next\nThe company\u2019s flagship product, Claude, has evolved dramatically. Claude Opus 4.5, released in November 2025, represents what Anthropic describes as the best model in the world for coding, agents, and computer use. The model delivers frontier performance with dramatic improvements in token efficiency and meaningful enhancements to everyday tasks like slides and spreadsheets. [...] Notably, OpenAI announced it would retire GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT on January 29, 2026, signaling the rapid pace of model iteration. The company also introduced Prism, a new product that showcases their continued innovation in AI applications. [...] Google DeepMind continues to demonstrate why it remains a formidable force in AI research. In November 2025, they unveiled Gemini 3, described as ushering in a new era of intelligence. The model family includes Gemini 3 Flash, designed for frontier intelligence built for speed, released in December 2025.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] The Latest Breakthroughs in Generative AI",
+      "url": "https://www.linkedin.com/pulse/latest-breakthroughs-generative-ai-briit--tnzoe",
+      "summary": "# The Latest Breakthroughs in Generative AI\n## The Rise of Diffusion Models\nOne of the most significant breakthroughs in generative AI has been the development of diffusion models. These models, pioneered by researchers at Google and the University of California, Berkeley, have demonstrated unprecedented capabilities in image and video generation.\n\nA notable example is the DALL-E 2 model, which has garnered widespread attention for its ability to generate stunning, photorealistic images from simple text prompts.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] 2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
+      "url": "http://arxiv.org/abs/2411.00744v3",
+      "summary": "Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieva...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Strongly Language-Centric Causal World Models",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.41437v1",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "http://arxiv.org/abs/2612.41432v1",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Auditing LLM-as-a-Judge Biases in Decision Models",
+      "url": "http://arxiv.org/abs/2612.41429v1",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "http://arxiv.org/abs/2612.41428v1",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection ...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181. Downloads: 74938",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, glm_loop, text-generation, conversational, en. Downloads: 11852",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "Trending HF Model. Tags: vLLM, conversational, image-text-to-text, en, fr, de. Downloads: 49818",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "HN Score: 1016. Comments: 399",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "summary": "HN Score: 37. Comments: 13",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "summary": "HN Score: 121. Comments: 23",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "summary": "HN Score: 225. Comments: 62",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "HN Score: 195. Comments: 84",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Medium",
+      "url": "https://kasata.medium.com/the-complete-guide-to-generative-ai-in-2026-latest-breakthroughs-industry-disruptions-and-what-c81248306587",
+      "summary": "# The Complete Guide to Generative AI in 2026: Latest Breakthroughs, Industry Disruptions, and What Comes Next\nThe company\u2019s flagship product, Claude, has evolved dramatically. Claude Opus 4.5, released in November 2025, represents what Anthropic describes as the best model in the world for coding, agents, and computer use. The model delivers frontier performance with dramatic improvements in token efficiency and meaningful enhancements to everyday tasks like slides and spreadsheets. [...] Notably, OpenAI announced it would retire GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT on January 29, 2026, signaling the rapid pace of model iteration. The company also introduced Prism, a new product that showcases their continued innovation in AI applications. [...] Google DeepMind continues to demonstrate why it remains a formidable force in AI research. In November 2025, they unveiled Gemini 3, described as ushering in a new era of intelligence. The model family includes Gemini 3 Flash, designed for frontier intelligence built for speed, released in December 2025.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] The Latest Breakthroughs in Generative AI",
+      "url": "https://www.linkedin.com/pulse/latest-breakthroughs-generative-ai-briit--tnzoe",
+      "summary": "# The Latest Breakthroughs in Generative AI\n## The Rise of Diffusion Models\nOne of the most significant breakthroughs in generative AI has been the development of diffusion models. These models, pioneered by researchers at Google and the University of California, Berkeley, have demonstrated unprecedented capabilities in image and video generation.\n\nA notable example is the DALL-E 2 model, which has garnered widespread attention for its ability to generate stunning, photorealistic images from simple text prompts.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] 2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "http://arxiv.org/abs/2612.41455v1",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "http://arxiv.org/abs/2612.41454v1",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
+      "url": "http://arxiv.org/abs/2411.00744v3",
+      "summary": "Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieva...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Strongly Language-Centric Causal World Models",
+      "url": "http://arxiv.org/abs/2612.41447v1",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.41437v1",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "http://arxiv.org/abs/2612.41432v1",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Auditing LLM-as-a-Judge Biases in Decision Models",
+      "url": "http://arxiv.org/abs/2612.41429v1",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "http://arxiv.org/abs/2612.41428v1",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection ...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181. Downloads: 74938",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, glm_loop, text-generation, conversational, en. Downloads: 11852",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "Trending HF Model. Tags: vLLM, conversational, image-text-to-text, en, fr, de. Downloads: 49818",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "HN Score: 1016. Comments: 399",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "summary": "HN Score: 37. Comments: 13",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "summary": "HN Score: 121. Comments: 23",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "summary": "HN Score: 225. Comments: 62",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "HN Score: 195. Comments: 84",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
