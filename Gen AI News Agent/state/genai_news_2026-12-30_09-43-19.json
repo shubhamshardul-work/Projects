@@ -1,0 +1,369 @@
+{
+  "search_query": "latest breakthroughs, releases, and news in Generative AI",
+  "days": 2,
+  "tavily_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] 10 Latest Breakthroughs in Generative AI - Fusion Chat",
+      "url": "https://fusionchat.ai/news/10-latest-breakthroughs-in-generative-ai",
+      "summary": "# 10 Latest Breakthroughs in Generative AI\n## Transformative Developments from OpenAI, DeepMind, Meta ...\n### OpenAI\nOpenAI o3 Model\n\n### Google DeepMind\n\nGoogle DeepMind has expanded its AI arsenal with three distinct Gemini 2.0 variants - Flash, Pro, and Flash-Lite. The standout Pro version features a 2-million token context window and enhanced coding capabilities, while Flash-Lite offers improved performance at 1.5 Flash costs.\n\nThe release brings multimodal capabilities across all models with text output, marking Google's strategic push in the competitive AI landscape. Read more [...] \n### MIT and Partner Institutions\nResearchers from MIT and partner institutions have unveiled Satori, a groundbreaking 7B parameter AI model that can improve its reasoning abilities without extensive human supervision. The model introduces a novel Chain-of-Action-Thought (COAT) approach that enables it to reflect on and explore alternative solutions during problem-solving.",
+      "source": "Tavily Search"
+    }
+  ],
+  "rss_news": [
+    {
+      "title": "[RSS] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    }
+  ],
+  "arxiv_news": [
+    {
+      "title": "[ArXiv] Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
+      "url": "http://arxiv.org/abs/2609.26796v2",
+      "summary": "Diffusion large language models (dLLMs) have emerged as a promising alternative to autoregressive LLMs by enabling non-autoregressive text generation. However, inefficient inference limits their pract...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "http://arxiv.org/abs/2612.47187v1",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "http://arxiv.org/abs/2612.43893v2",
+      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful,...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "http://arxiv.org/abs/2612.47176v1",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "url": "http://arxiv.org/abs/2612.47173v1",
+      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "http://arxiv.org/abs/2612.47170v1",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "http://arxiv.org/abs/2612.47169v1",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Poisson Limits of Bernoulli Bandits",
+      "url": "http://arxiv.org/abs/2612.47167v1",
+      "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probabil...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "http://arxiv.org/abs/2612.47164v1",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] On the Convergence of Alternating Regret Matching Algorithms",
+      "url": "http://arxiv.org/abs/2611.02521v2",
+      "summary": "Alternating updates, in which players are updated in turn, typically perform better in regret matching algorithms than simultaneous updates. Alternation within the regret matching family has long been...",
+      "source": "ArXiv API"
+    }
+  ],
+  "github_news": [],
+  "hf_news": [
+    {
+      "title": "[HuggingFace] TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "summary": "Trending HF Model. Tags: tinyasr, safetensors, asr, automatic-speech-recognition, speech-recognition, multilingual. Downloads: 0",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, glm_loop, text-generation, conversational, en. Downloads: 19682",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "summary": "Trending HF Model. Tags: neutrino2, neutrino-2, fermion-research, reasoning, looped, fermion-kv. Downloads: 17366",
+      "source": "Hugging Face API"
+    }
+  ],
+  "hn_news": [
+    {
+      "title": "[HackerNews] Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "summary": "HN Score: 442. Comments: 192",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "summary": "HN Score: 527. Comments: 133",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "summary": "HN Score: 270. Comments: 33",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "summary": "HN Score: 119. Comments: 25",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "summary": "HN Score: 215. Comments: 229",
+      "source": "HackerNews Top Stories"
+    }
+  ],
+  "reddit_news": [],
+  "youtube_news": [
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "raw_news": [
+    {
+      "title": "[Tavily] Latest AI breakthroughs News | December, 2026 (STARTUP EDITION)",
+      "url": "https://blog.mean.ceo/latest-ai-breakthroughs-news-december-2026",
+      "summary": "# TL;DR: Latest AI Breakthroughs News, December 2026, and What Small Teams Can Do With It\n- Frontier models got stronger, and one is now free. GPT-5.4 scored 57.7% on SWE-Bench Pro and 92.8% on GPQA Diamond. GPT-6 is free for ChatGPT users, and Google released Gemini 4 Argon.\n- Prices are falling fast. A $6 million model rivals systems that cost far more. A 1.6 trillion parameter open-weights model was trained with zero Nvidia chips and released under an MIT license. Local models like Qwen 3 keep client files private, which helps with GDPR.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] Generative AI: Latest breakthroughs and developments | S&P Global",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/generative-ai-latest-breakthroughs-and-developments",
+      "summary": "# Generative AI: Latest breakthroughs and developments\nOpenAI announced DALL.E 3 on the same day Microsoft made its announcements, declaring the model to be in research preview, and available to ChatGPT Plus and Enterprise customers in October.\n\nGoogle announced generative AI product enhancements at its Google Cloud Next conference. [...] Prominent among them was its Duet AI assistant, which is generally available across its Workspace apps and is in an expanded preview release as part of the Google Cloud Platform, where it is used to generate code and in GCP's Security Cloud. Google also announced new models from Anthropic and Meta Platforms Inc. to its Vertex service and upgrades to Google's PaLM, Codey and Imagen models. [...] Baidu Inc.'s ERNIE, ByteDance's Doubao, and chatbots from Baichuan and Zhipu AI are now available for general use. OpenAI's ChatGPT is not officially available in China, and channels that provide access have been clamped down upon by regulators. Tencent Holdings Ltd. announced the availability of its Hunyuan LLM, with Vice President Jiang Jie saying it will be competing with over 130 LLMs already available in China.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[Tavily] 10 Latest Breakthroughs in Generative AI - Fusion Chat",
+      "url": "https://fusionchat.ai/news/10-latest-breakthroughs-in-generative-ai",
+      "summary": "# 10 Latest Breakthroughs in Generative AI\n## Transformative Developments from OpenAI, DeepMind, Meta ...\n### OpenAI\nOpenAI o3 Model\n\n### Google DeepMind\n\nGoogle DeepMind has expanded its AI arsenal with three distinct Gemini 2.0 variants - Flash, Pro, and Flash-Lite. The standout Pro version features a 2-million token context window and enhanced coding capabilities, while Flash-Lite offers improved performance at 1.5 Flash costs.\n\nThe release brings multimodal capabilities across all models with text output, marking Google's strategic push in the competitive AI landscape. Read more [...] \n### MIT and Partner Institutions\nResearchers from MIT and partner institutions have unveiled Satori, a groundbreaking 7B parameter AI model that can improve its reasoning abilities without extensive human supervision. The model introduces a novel Chain-of-Action-Thought (COAT) approach that enables it to reflect on and explore alternative solutions during problem-solving.",
+      "source": "Tavily Search"
+    },
+    {
+      "title": "[RSS] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[RSS] AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "source": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "title": "[ArXiv] Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
+      "url": "http://arxiv.org/abs/2609.26796v2",
+      "summary": "Diffusion large language models (dLLMs) have emerged as a promising alternative to autoregressive LLMs by enabling non-autoregressive text generation. However, inefficient inference limits their pract...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "http://arxiv.org/abs/2612.47187v1",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "http://arxiv.org/abs/2612.43893v2",
+      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful,...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "http://arxiv.org/abs/2612.47176v1",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "url": "http://arxiv.org/abs/2612.47173v1",
+      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "http://arxiv.org/abs/2612.47170v1",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "http://arxiv.org/abs/2612.47169v1",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] Poisson Limits of Bernoulli Bandits",
+      "url": "http://arxiv.org/abs/2612.47167v1",
+      "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probabil...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "http://arxiv.org/abs/2612.47164v1",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[ArXiv] On the Convergence of Alternating Regret Matching Algorithms",
+      "url": "http://arxiv.org/abs/2611.02521v2",
+      "summary": "Alternating updates, in which players are updated in turn, typically perform better in regret matching algorithms than simultaneous updates. Alternation within the regret matching family has long been...",
+      "source": "ArXiv API"
+    },
+    {
+      "title": "[HuggingFace] TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "summary": "Trending HF Model. Tags: tinyasr, safetensors, asr, automatic-speech-recognition, speech-recognition, multilingual. Downloads: 0",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "Trending HF Model. Tags: transformers, safetensors, glm_loop, text-generation, conversational, en. Downloads: 19682",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HuggingFace] FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "summary": "Trending HF Model. Tags: neutrino2, neutrino-2, fermion-research, reasoning, looped, fermion-kv. Downloads: 17366",
+      "source": "Hugging Face API"
+    },
+    {
+      "title": "[HackerNews] Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "summary": "HN Score: 442. Comments: 192",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "summary": "HN Score: 527. Comments: 133",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "summary": "HN Score: 270. Comments: 33",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "summary": "HN Score: 119. Comments: 25",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[HackerNews] ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "summary": "HN Score: 215. Comments: 229",
+      "source": "HackerNews Top Stories"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    },
+    {
+      "title": "[YouTube AI] Keyboard shortcuts",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "summary": "Video transcript unavailable.",
+      "source": "YouTube AI Channels"
+    }
+  ],
+  "categorized_news": {
+    "business": [],
+    "technical": [],
+    "research": []
+  },
+  "curated_news": [],
+  "final_report": "No significant news found today.",
+  "email_log": {
+    "status": "skipped_no_report",
+    "subscribers_found": 0,
+    "sheet_status": "not_attempted",
+    "email_status": "not_attempted"
+  }
+}
